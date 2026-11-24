@@ -1,6 +1,6 @@
 # BeingDB WASM
 
-**Query [BeingDB](https://github.com/jptmoore/beingdb) facts in the web
+**Query [BeingDB](https://github.com/beingdb/beingdb) facts in the web
 browser. No server, nothing to install.**
 
 BeingDB WASM is BeingDB's own query engine compiled to WebAssembly. It turns a
@@ -21,11 +21,11 @@ queries in their browser.
 
 ## Try it
 
-- **[REWIND interviews](https://jptmoore.github.io/beingdb-rewind-interviews/)**:
+- **[REWIND interviews](https://beingdb.github.io/beingdb-rewind-interviews/)**:
   facts from artists' interviews, published with BeingDB WASM on GitHub
   Pages. It is the example to copy (see
   [Publish on GitHub Pages](#publish-on-github-pages)).
-- **[Interactive tutorial](https://jptmoore.github.io/beingdb-wasm/tutorial/)**:
+- **[Interactive tutorial](https://beingdb.github.io/beingdb-wasm/tutorial/)**:
   learn the BeingDB query language step by step, on the same data.
 
 ## Publish your own facts
@@ -35,7 +35,7 @@ You need a BeingDB export of your facts and Node >= 22.
 **1. Export your facts with BeingDB.** BeingDB compiles a Git repository of
 facts into a pack store, and `beingdb export` writes that pack as a single
 file for the browser. See the BeingDB
-[README](https://github.com/jptmoore/beingdb#run-in-the-browser) for
+[README](https://github.com/beingdb/beingdb#run-in-the-browser) for
 installing BeingDB and compiling facts.
 
 ```sh
@@ -45,7 +45,7 @@ beingdb export --pack ./pack_store -o facts.browser.json
 **2. Bundle it into a site.**
 
 ```sh
-git clone https://github.com/jptmoore/beingdb-wasm.git
+git clone https://github.com/beingdb/beingdb-wasm.git
 cd beingdb-wasm
 npm run bundle -- --data ../facts.browser.json --title "My facts" --out ../my-site
 npm run preview -- ../my-site        # http://localhost:8000/
@@ -113,9 +113,9 @@ npm run bundle -- --data ../facts.browser.json --config ../my-facts/site/beingdb
 Then set Settings > Pages > Source: "Deploy from a branch", `main`, `/docs`.
 Every push then publishes, with no workflow to maintain. Re-export and
 re-bundle whenever the facts change. The
-[REWIND interviews](https://github.com/jptmoore/beingdb-rewind-interviews)
+[REWIND interviews](https://github.com/beingdb/beingdb-rewind-interviews)
 repository works this way; its `npm run build-site`
-([scripts/build-site.mjs](https://github.com/jptmoore/beingdb-rewind-interviews/blob/main/scripts/build-site.mjs))
+([scripts/build-site.mjs](https://github.com/beingdb/beingdb-rewind-interviews/blob/main/scripts/build-site.mjs))
 compiles, exports and bundles in one step.
 
 ### Versions
@@ -150,7 +150,7 @@ Load once, query many times. `load` returns `{"error": ...}` for a file it
 cannot read. Before `load`, queries run against a tiny built-in sample.
 
 Every response has the shape of the native server's; see BeingDB's
-[API reference](https://github.com/jptmoore/beingdb/blob/main/docs/api.md).
+[API reference](https://github.com/beingdb/beingdb/blob/main/docs/api.md).
 
 - `query(dsl)` caps results at 1000 rows, like the server's default
   `max_results`: `count` is the number of rows returned, `total` the number
@@ -162,7 +162,7 @@ Every response has the shape of the native server's; see BeingDB's
   `types` and `examples`, plus any declared `description`, `role` and
   `semanticType`, and the `environmentFingerprint` of the loaded data.
 - `diagnose(dsl)` reports problems without running the query: validation,
-  data-aware [diagnostics](https://github.com/jptmoore/beingdb/blob/main/docs/api.md#diagnose-dsl)
+  data-aware [diagnostics](https://github.com/beingdb/beingdb/blob/main/docs/api.md#diagnose-dsl)
   such as `constant_not_at_position`, suggestions for a misspelled constant,
   and any repair BeingDB can prove (`repair.query`).
 - `validate(dsl)` and `explain(dsl)` check a query against the data without
@@ -170,15 +170,15 @@ Every response has the shape of the native server's; see BeingDB's
   plan (`plan`, `planText`).
 - `resolve(text, candidates)` finds the stored values a text mentions (for
   example the names in a question), matching exactly, by
-  [`label`/`alias`](https://github.com/jptmoore/beingdb/blob/main/docs/query-language.md#naming-values-label-and-alias),
+  [`label`/`alias`](https://github.com/beingdb/beingdb/blob/main/docs/query-language.md#naming-values-label-and-alias),
   with small misspellings, or as part of a longer name; see
-  [`GET /resolve`](https://github.com/jptmoore/beingdb/blob/main/docs/api.md#resolve-values-mentioned-in-text).
+  [`GET /resolve`](https://github.com/beingdb/beingdb/blob/main/docs/api.md#resolve-values-mentioned-in-text).
   `candidates` (1-50, default 10) is optional. The name index is built on
   the first call after `load`.
 - `about(value, limit)` lists every fact a value (one literal, e.g.
   `judith_goddard` or `"Hey Bud"`) occurs in, grouped by predicate and
   position, at most `limit` (1-100, default 20) per group; see
-  [`GET /about`](https://github.com/jptmoore/beingdb/blob/main/docs/api.md#everything-about-a-value).
+  [`GET /about`](https://github.com/beingdb/beingdb/blob/main/docs/api.md#everything-about-a-value).
 
 ## How it works
 
@@ -236,7 +236,7 @@ runtime sources are used (`vendor/beingdb_runtime` is a committed symlink to
 `../beingdb/lib/runtime`); nothing native is compiled.
 
 ```sh
-git clone https://github.com/jptmoore/beingdb.git      # next to beingdb-wasm
+git clone https://github.com/beingdb/beingdb.git      # next to beingdb-wasm
 cd beingdb-wasm
 opam switch create . ocaml-base-compiler.5.4.0 --no-install
 eval $(opam env)
@@ -300,7 +300,7 @@ vendor/              symlink to ../beingdb/lib/runtime
 ### The bundled REWIND dataset
 
 The tutorial and the tests use a bundled export of the
-[REWIND interviews](https://github.com/jptmoore/beingdb-rewind-interviews)
+[REWIND interviews](https://github.com/beingdb/beingdb-rewind-interviews)
 ([data/rewind.browser.json](data/rewind.browser.json)), with goldens recorded
 from the native server ([fixtures/rewind_golden.json](fixtures/rewind_golden.json))
 and metadata ([data/rewind.browser.meta.json](data/rewind.browser.meta.json):
@@ -331,7 +331,7 @@ changed), or revert with `git checkout -- data fixtures`.
 
 | Option | Environment variable | |
 |---|---|---|
-| `--source URL` or `--source DIR` | `REWIND_SOURCE` | Facts to compile: a Git URL (default `https://github.com/jptmoore/beingdb-rewind-interviews.git`), or a local checkout (imported with `beingdb import`, including uncommitted changes, which are recorded as `dirty`) |
+| `--source URL` or `--source DIR` | `REWIND_SOURCE` | Facts to compile: a Git URL (default `https://github.com/beingdb/beingdb-rewind-interviews.git`), or a local checkout (imported with `beingdb import`, including uncommitted changes, which are recorded as `dirty`) |
 | `--pack DIR` | `BEINGDB_PACK` | Export an already compiled pack instead (its source is then not recorded) |
 | | `BEINGDB_OPAM_SWITCH` | opam switch with native BeingDB's dependencies (default: the switch opam selects in `../beingdb`) |
 
@@ -344,7 +344,7 @@ This repository's own switch does not need Irmin.
 metadata and the goldens do not agree. Artefacts in other repositories that
 pin the fingerprint are not updated by this command; when it reports a
 changed fingerprint, regenerate them separately, for example the
-[beingdb-webllm](https://github.com/jptmoore/beingdb-webllm) evaluation
+[beingdb-webllm](https://github.com/beingdb/beingdb-webllm) evaluation
 question sets (`eval/questions*.json`).
 
 The command wraps these steps, which can help with debugging. With a compiled

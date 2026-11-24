@@ -7,10 +7,10 @@ minute. There is no server, no account and nothing to install, which suits
 workshops, demonstrations and first contact with BeingDB.
 
 It is derived from the native tutorial,
-[`beingdb/docs/tutorial.md`](https://github.com/jptmoore/beingdb/blob/main/docs/tutorial.md),
+[`beingdb/docs/tutorial.md`](https://github.com/beingdb/beingdb/blob/main/docs/tutorial.md),
 and uses the same dataset, examples and expected results.
 
-**Live:** <https://jptmoore.github.io/beingdb-wasm/tutorial/>
+**Live:** <https://beingdb.github.io/beingdb-wasm/tutorial/>
 
 Everything runs in the browser: queries execute locally in WebAssembly and
 are never sent anywhere. The site is static HTML, CSS, JavaScript, one `.wasm`
@@ -72,7 +72,7 @@ that the required files exist, the page code has no localhost or
 root-relative URLs, the runtime and data load, a lesson query and a join
 return the expected rows, every request stays under the base path, and the
 `.wasm` is served as `application/wasm`. `node scripts/site.mjs verify --url
-https://jptmoore.github.io/beingdb-wasm/` runs the same browser checks against
+https://beingdb.github.io/beingdb-wasm/` runs the same browser checks against
 the live site.
 
 ## How it works
@@ -109,7 +109,7 @@ fetches it from `../web/rewind.browser.json`.
 
 | | |
 |---|---|
-| Source | [jptmoore/beingdb-rewind-interviews](https://github.com/jptmoore/beingdb-rewind-interviews), `predicates/` |
+| Source | [beingdb/beingdb-rewind-interviews](https://github.com/beingdb/beingdb-rewind-interviews), `predicates/` |
 | Revision, size, fingerprint | recorded in [`data/rewind.browser.meta.json`](../data/rewind.browser.meta.json) |
 
 The fingerprint is BeingDB's `environmentFingerprint`, computed from the loaded
@@ -216,8 +216,8 @@ It keeps the native tutorial's concepts, order, examples and data caveat, and
 leaves out what only exists because of the command-line workflow: installing,
 `beingdb clone`/`compile`/`pull`, the REPL, query files and the HTTP server.
 For those, and for the complete query language, see the native
-[tutorial](https://github.com/jptmoore/beingdb/blob/main/docs/tutorial.md)
-and [query language reference](https://github.com/jptmoore/beingdb/blob/main/docs/query-language.md).
+[tutorial](https://github.com/beingdb/beingdb/blob/main/docs/tutorial.md)
+and [query language reference](https://github.com/beingdb/beingdb/blob/main/docs/query-language.md).
 
 ## Limitations
 

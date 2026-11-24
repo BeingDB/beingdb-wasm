@@ -10,7 +10,7 @@
 //   node scripts/site.mjs serve [--port N] serve dist/site/ under the Pages base path
 //   node scripts/site.mjs serve --dir DIR  serve DIR (e.g. a bundle) at /
 //   node scripts/site.mjs verify           check dist/site/ in headless Chrome under the base path
-//   node scripts/site.mjs verify --url U   check a deployed site, e.g. https://jptmoore.github.io/beingdb-wasm/
+//   node scripts/site.mjs verify --url U   check a deployed site, e.g. https://beingdb.github.io/beingdb-wasm/
 //   node scripts/site.mjs deploy           trigger the GitHub Pages workflow on main (needs gh)
 //   node scripts/site.mjs test             dune test, then check prebuilt/ and the bundled dataset
 //
@@ -43,7 +43,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const BUILD = join(ROOT, "_build", "default");
 const PREBUILT = join(ROOT, "prebuilt");
 const DIST = join(ROOT, "dist", "site");
-// GitHub Pages project site: https://jptmoore.github.io/beingdb-wasm/
+// GitHub Pages project site: https://beingdb.github.io/beingdb-wasm/
 const PAGES_BASE = "/beingdb-wasm/";
 const WORKFLOW = "pages.yml";
 

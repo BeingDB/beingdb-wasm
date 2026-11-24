@@ -13,7 +13,7 @@
 //
 // Environment:
 //   REWIND_SOURCE        facts to compile: a Git URL or a local checkout
-//                        (default: https://github.com/jptmoore/beingdb-rewind-interviews.git)
+//                        (default: https://github.com/beingdb/beingdb-rewind-interviews.git)
 //   BEINGDB_PACK         use this already compiled pack instead of compiling REWIND_SOURCE
 //   BEINGDB_OPAM_SWITCH  opam switch with native BeingDB's dependencies (Irmin)
 //                        (default: the switch opam selects in ../beingdb)
@@ -36,7 +36,7 @@ const GOLDEN = join(ROOT, "fixtures", "rewind_golden.json");
 const PREBUILT = join(ROOT, "prebuilt");
 const RUNTIME_MANIFEST = join(PREBUILT, "runtime.json");
 const WORKFLOW = join(ROOT, ".github", "workflows", "pages.yml");
-const DEFAULT_SOURCE = "https://github.com/jptmoore/beingdb-rewind-interviews.git";
+const DEFAULT_SOURCE = "https://github.com/beingdb/beingdb-rewind-interviews.git";
 
 const NATIVE_ONLY =
   "Native BeingDB is only needed to regenerate the bundled REWIND dataset. You do not need it to use or run\n" +
@@ -183,7 +183,7 @@ function updateRuntime() {
   if (!runtimeSources())
     fail(
       "the BeingDB runtime sources are missing: clone BeingDB next to this repository\n" +
-        "  git clone https://github.com/jptmoore/beingdb.git ../beingdb\n" +
+        "  git clone https://github.com/beingdb/beingdb.git ../beingdb\n" +
         "Only maintainers need this; `npm run dev` uses the committed prebuilt runtime.",
     );
   const commit = git(BEINGDB, ["rev-parse", "HEAD"]);
@@ -214,7 +214,7 @@ function updateRuntime() {
   writeJson(RUNTIME_MANIFEST, {
     description: "Prebuilt release BeingDB WASM runtime used by `npm run dev`. Written by `npm run update-runtime`; checked by `npm test`.",
     sources: runtimeSources(),
-    beingdb: { repository: "https://github.com/jptmoore/beingdb.git", commit, dirty },
+    beingdb: { repository: "https://github.com/beingdb/beingdb.git", commit, dirty },
     toolchain: {
       ocaml: version(["ocamlc", "-version"]),
       wasm_of_ocaml: version(["wasm_of_ocaml", "--version"]),
@@ -236,7 +236,7 @@ function nativeSwitch() {
     fail(
       `native BeingDB was not found at ../beingdb (next to this repository).\n${NATIVE_ONLY}\n\n` +
         "To regenerate the dataset, clone it there and install its dependencies:\n" +
-        "  git clone https://github.com/jptmoore/beingdb.git ../beingdb\n" +
+        "  git clone https://github.com/beingdb/beingdb.git ../beingdb\n" +
         "  (cd ../beingdb && opam install . --deps-only)",
     );
   if (!has("opam")) fail(`opam is required to build native BeingDB (https://opam.ocaml.org/).\n${NATIVE_ONLY}`);
@@ -360,7 +360,7 @@ async function updateDemoData() {
       predicates: predicates.predicates.length,
       facts: predicates.predicates.reduce((n, p) => n + p.count, 0),
       source: provenance,
-      beingdb: { repository: "https://github.com/jptmoore/beingdb.git", commit, dirty: isDirty(BEINGDB) },
+      beingdb: { repository: "https://github.com/beingdb/beingdb.git", commit, dirty: isDirty(BEINGDB) },
     };
 
     // The dataset, its metadata and the goldens are installed together.

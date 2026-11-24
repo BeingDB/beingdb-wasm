@@ -36,7 +36,7 @@ jobs:
       - name: Check out BeingDB next to this repository
         run: |
           git init -q ../beingdb
-          git -C ../beingdb fetch -q --depth 1 https://github.com/jptmoore/beingdb.git "$BEINGDB_REF"
+          git -C ../beingdb fetch -q --depth 1 https://github.com/beingdb/beingdb.git "$BEINGDB_REF"
           git -C ../beingdb checkout -q FETCH_HEAD
           test -d vendor/beingdb_runtime/
 

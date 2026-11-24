@@ -11,11 +11,11 @@
   "predicates": 114,
   "facts": 1778,
   "source": {
-    "repository": "https://github.com/jptmoore/beingdb-rewind-interviews.git",
+    "repository": "https://github.com/beingdb/beingdb-rewind-interviews.git",
     "commit": "a561d791c3500778d9d1d210ca4fcfc353218eeb"
   },
   "beingdb": {
-    "repository": "https://github.com/jptmoore/beingdb.git",
+    "repository": "https://github.com/beingdb/beingdb.git",
     "commit": "b100366aa81a0169714be88506d091a72403dd27",
     "dirty": false
   }

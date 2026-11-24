@@ -130,7 +130,7 @@
       "query": "find Artist, Institution\nwhere\n  interviewed_artist(Artist)\n  employed_by(Artist, Institution)\norder by Artist",
       "notes": [
         "Use the predicate list and Describe from the first lessons to find what you need.",
-        "For the complete language, see the [query language reference](https://github.com/jptmoore/beingdb/blob/main/docs/query-language.md). To install BeingDB and work with the full archive, see the [native tutorial](https://github.com/jptmoore/beingdb/blob/main/docs/tutorial.md)."
+        "For the complete language, see the [query language reference](https://github.com/beingdb/beingdb/blob/main/docs/query-language.md). To install BeingDB and work with the full archive, see the [native tutorial](https://github.com/beingdb/beingdb/blob/main/docs/tutorial.md)."
       ],
       "expect": {
         "total": 27
