@@ -6,7 +6,7 @@
 //       Regenerate data/rewind.browser.json, data/rewind.browser.meta.json and
 //       fixtures/rewind_golden.json together from the REWIND facts, then validate.
 //       Needs native BeingDB (../beingdb) and an opam switch with its dependencies.
-//   node scripts/maintain.mjs update-runtime [--allow-dirty]
+//   node scripts/maintain.mjs update-runtime [--allow-dirty] [--allow-untagged]
 //       Rebuild the release WASM runtime and refresh prebuilt/ (used by `npm run dev`).
 //   node scripts/maintain.mjs check
 //       Check prebuilt/ and the bundled dataset against their metadata (part of `npm test`).
@@ -190,6 +190,11 @@ function updateRuntime() {
   const dirty = isDirty(BEINGDB);
   if (dirty && !process.argv.includes("--allow-dirty"))
     fail("../beingdb has uncommitted changes, so the prebuilt runtime could not be reproduced; commit them or pass --allow-dirty");
+  // Projects that compile facts download the `beingdb` release binary with this version.
+  const beingdbVersion = readFileSync(join(BEINGDB, "dune-project"), "utf8").match(/^\(version (.+)\)$/m)?.[1];
+  if (!beingdbVersion) fail("could not read (version ...) from ../beingdb/dune-project");
+  if (git(BEINGDB, ["tag", "--points-at", "HEAD", "--list", `v${beingdbVersion}`]) !== `v${beingdbVersion}` && !process.argv.includes("--allow-untagged"))
+    fail(`../beingdb is not at the release tag v${beingdbVersion}: check it out (git -C ../beingdb checkout v${beingdbVersion}) or pass --allow-untagged`);
 
   step("Building the release WASM runtime (one module, which Safari requires)");
   try {
@@ -214,7 +219,7 @@ function updateRuntime() {
   writeJson(RUNTIME_MANIFEST, {
     description: "Prebuilt release BeingDB WASM runtime used by `npm run dev`. Written by `npm run update-runtime`; checked by `npm test`.",
     sources: runtimeSources(),
-    beingdb: { repository: "https://github.com/beingdb/beingdb.git", commit, dirty },
+    beingdb: { repository: "https://github.com/beingdb/beingdb.git", version: beingdbVersion, commit, dirty },
     toolchain: {
       ocaml: version(["ocamlc", "-version"]),
       wasm_of_ocaml: version(["wasm_of_ocaml", "--version"]),
