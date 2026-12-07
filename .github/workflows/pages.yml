@@ -22,7 +22,7 @@ concurrency:
 env:
   # BeingDB checkout the runtime is built from (vendor/ symlinks to ../beingdb).
   # Must equal the commit in prebuilt/runtime.json (`npm test` checks this).
-  BEINGDB_REF: 145ecf98f9d6d014f7d33afd30f489adbbc0f775
+  BEINGDB_REF: 0afe1cf861265c78b622937edc42daf4f02e7b5e
   BINARYEN: version_133
   BINARYEN_SHA256: 2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489
 

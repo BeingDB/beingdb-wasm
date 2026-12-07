@@ -1,10 +1,10 @@
 {
   "description": "Prebuilt release BeingDB WASM runtime used by `npm run dev`. Written by `npm run update-runtime`; checked by `npm test`.",
-  "sources": "sha256:b942697bfe7660934354a71ce2a81c4bbfd59305a66322980bffe4eb837f2fa2",
+  "sources": "sha256:ddd2c5b2a9fd8149c7fa2f66b48755b9bf2fd7c5a101bb8191e481bb28ef112b",
   "beingdb": {
     "repository": "https://github.com/beingdb/beingdb.git",
-    "version": "0.5.7",
-    "commit": "145ecf98f9d6d014f7d33afd30f489adbbc0f775",
+    "version": "0.5.8",
+    "commit": "0afe1cf861265c78b622937edc42daf4f02e7b5e",
     "dirty": false
   },
   "toolchain": {
@@ -13,7 +13,7 @@
     "binaryen": "133"
   },
   "files": {
-    "main.bc.wasm.js": "sha256:b22c6381a31a9276e8bacc19be6f03036cec9c0cb6a7d3c6209823ac79c6d607",
-    "main.bc.wasm.assets/code-39bcc634500ef06d6257.wasm": "sha256:80e613cd483301a4b42e4851ad0e1b45cffa6f5ca792b9385d3a617c9c87607e"
+    "main.bc.wasm.js": "sha256:1d3c7a33ee0115577000c41cae5f3dc0a85e4aaea661cd1ef47a062f64db2d5f",
+    "main.bc.wasm.assets/code-bb6a10c7d5cf17e2e797.wasm": "sha256:b7e4010a8a3d285e772833c9b5e1a185f1cc274ef95f4272800e44a006a1380d"
   }
 }
