@@ -26,31 +26,31 @@
      [
       {
        "type": "atom",
-       "value": "static_acceleration"
+       "value": "contortions"
       },
       {
        "type": "atom",
-       "value": "david_critchley"
+       "value": "mike_stubbs"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "running_time"
+       "value": "one_of_these_days"
       },
       {
        "type": "atom",
-       "value": "madelon_hooykaas"
+       "value": "elsa_stansfield"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "museum_of_memory_1"
+       "value": "on_boundaries"
       },
       {
        "type": "atom",
-       "value": "madelon_hooykaas"
+       "value": "elsa_stansfield"
       }
      ]
     ]
@@ -148,21 +148,21 @@
      [
       {
        "type": "atom",
-       "value": "rewind_rose_garrard_interview"
+       "value": "rewind_madelon_hooykaas_interview"
       },
       {
        "type": "atom",
-       "value": "rose_garrard"
+       "value": "madelon_hooykaas"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "rewind_david_critchley_interview"
+       "value": "rewind_mike_stubbs_interview"
       },
       {
        "type": "atom",
-       "value": "david_critchley"
+       "value": "mike_stubbs"
       }
      ],
      [
@@ -195,19 +195,19 @@
      [
       {
        "type": "atom",
-       "value": "window_water_baby_moving"
+       "value": "butlers_wharf_24_minute_retrospective"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "elgar_figure_in_sculpture"
+       "value": "scratch_pieces"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "coronation_street_piece"
+       "value": "territories"
       }
      ]
     ]
@@ -237,21 +237,21 @@
      [
       {
        "type": "atom",
-       "value": "lighthouse"
-      },
-      {
-       "type": "atom",
-       "value": "community_radio"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "upside_down_minutiae"
       },
       {
        "type": "atom",
        "value": "channel_4"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "lighthouse"
+      },
+      {
+       "type": "atom",
+       "value": "community_radio"
       }
      ]
     ]
@@ -315,21 +315,21 @@
      [
       {
        "type": "atom",
-       "value": "the_other_side"
-      },
-      {
-       "type": "atom",
-       "value": "de_la_warr_pavilion"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "spout_sculpture"
       },
       {
        "type": "atom",
        "value": "belle_vue_island"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "the_other_side"
+      },
+      {
+       "type": "atom",
+       "value": "de_la_warr_pavilion"
       }
      ]
     ]
@@ -363,7 +363,7 @@
       },
       {
        "type": "atom",
-       "value": "madonna"
+       "value": "annie_lennox"
       }
      ],
      [
@@ -373,7 +373,7 @@
       },
       {
        "type": "atom",
-       "value": "annie_lennox"
+       "value": "madonna"
       }
      ]
     ]
@@ -396,13 +396,13 @@
      [
       {
        "type": "atom",
-       "value": "pop_tour"
+       "value": "edinburgh_television_festival"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "edinburgh_television_festival"
+       "value": "pop_tour"
       }
      ]
     ]
@@ -504,7 +504,7 @@
       },
       {
        "type": "atom",
-       "value": "arts_council_of_great_britain"
+       "value": "british_council"
       }
      ],
      [
@@ -514,7 +514,7 @@
       },
       {
        "type": "atom",
-       "value": "british_council"
+       "value": "arts_council_of_great_britain"
       }
      ]
     ]
@@ -632,21 +632,21 @@
      [
       {
        "type": "atom",
-       "value": "london_video_arts"
+       "value": "in_two_minds"
       },
       {
        "type": "year",
-       "value": "1976"
+       "value": "1970"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "de_appel"
+       "value": "not_just_another_art_show"
       },
       {
        "type": "year",
-       "value": "1975"
+       "value": "1981"
       }
      ]
     ]
@@ -744,21 +744,11 @@
      [
       {
        "type": "atom",
-       "value": "brewing"
+       "value": "behind_the_veil"
       },
       {
        "type": "atom",
-       "value": "hook_norton_brewery"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "running_time"
-      },
-      {
-       "type": "atom",
-       "value": "north_of_england"
+       "value": "saudi_arabia"
       }
      ],
      [
@@ -769,6 +759,16 @@
       {
        "type": "atom",
        "value": "richmond_park"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "brewing"
+      },
+      {
+       "type": "atom",
+       "value": "hook_norton_brewery"
       }
      ]
     ]
@@ -798,6 +798,16 @@
      [
       {
        "type": "atom",
+       "value": "special_video_art_issue_may_1976"
+      },
+      {
+       "type": "atom",
+       "value": "studio_international"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "serpentine_1975_show"
       },
       {
@@ -813,16 +823,6 @@
       {
        "type": "atom",
        "value": "art_monthly"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "special_video_art_issue_may_1976"
-      },
-      {
-       "type": "atom",
-       "value": "studio_international"
       }
      ]
     ]
@@ -845,19 +845,19 @@
      [
       {
        "type": "atom",
-       "value": "zg"
+       "value": "north_east_london_polytechnic"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "brighton"
+       "value": "video_positive"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "national_union_of_mineworkers"
+       "value": "malvern_spa_association"
       }
      ]
     ]
@@ -887,11 +887,11 @@
      [
       {
        "type": "atom",
-       "value": "kevin_atherton"
+       "value": "peter_donebauer"
       },
       {
        "type": "atom",
-       "value": "rotterdam"
+       "value": "biddick_farm"
       }
      ],
      [
@@ -901,7 +901,7 @@
       },
       {
        "type": "atom",
-       "value": "herbert_art_gallery_video_show_1970s"
+       "value": "rotterdam"
       }
      ],
      [
@@ -945,7 +945,7 @@
       },
       {
        "type": "string",
-       "value": "lizard in amber"
+       "value": "fly in amber"
       }
      ],
      [
@@ -955,7 +955,7 @@
       },
       {
        "type": "string",
-       "value": "fly in amber"
+       "value": "lizard in amber"
       }
      ]
     ]
@@ -985,31 +985,31 @@
      [
       {
        "type": "atom",
-       "value": "elsa_stansfield"
+       "value": "david_dye"
       },
       {
        "type": "atom",
-       "value": "glasgow_school_of_art"
+       "value": "saint_martins"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "judith_goddard"
+       "value": "rose_garrard"
       },
       {
        "type": "atom",
-       "value": "royal_college_of_art"
+       "value": "birmingham_college_of_art"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "george_barber"
+       "value": "tony_hill"
       },
       {
        "type": "atom",
-       "value": "st_martins"
+       "value": "saint_martins"
       }
      ]
     ]
@@ -1039,31 +1039,31 @@
      [
       {
        "type": "atom",
-       "value": "mandala"
-      },
-      {
-       "type": "atom",
-       "value": "mike_ray"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "all_the_pieces_i_never_did"
-      },
-      {
-       "type": "atom",
-       "value": "david_critchley"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "special_video_art_issue_may_1976"
       },
       {
        "type": "atom",
        "value": "richard_cork"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "gallery_guide"
+      },
+      {
+       "type": "atom",
+       "value": "sally_williams"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "sweatlodge"
+      },
+      {
+       "type": "atom",
+       "value": "claire_pollack"
       }
      ]
     ]
@@ -1194,19 +1194,19 @@
      [
       {
        "type": "atom",
-       "value": "canada"
+       "value": "edinburgh"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "maastricht"
       }
      ],
      [
       {
        "type": "atom",
        "value": "montreal"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "cardiff"
       }
      ]
     ]
@@ -1236,31 +1236,31 @@
      [
       {
        "type": "atom",
-       "value": "television_interview"
+       "value": "the_other_side"
       },
       {
        "type": "atom",
-       "value": "arts_council_of_great_britain"
+       "value": "de_la_warr_pavilion"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "tv_interventions_93"
+       "value": "reservoir"
       },
       {
        "type": "atom",
-       "value": "mtv"
+       "value": "john_hansard_gallery"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "the_car_piece"
+       "value": "homing"
       },
       {
        "type": "atom",
-       "value": "film_and_video_umbrella"
+       "value": "bbc"
       }
      ]
     ]
@@ -1290,31 +1290,31 @@
      [
       {
        "type": "atom",
+       "value": "scratch_video_volume_1"
+      },
+      {
+       "type": "atom",
+       "value": "george_barber"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "locations_edinburgh"
+      },
+      {
+       "type": "atom",
+       "value": "alistair_macintosh"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "great_malvern"
       },
       {
        "type": "atom",
        "value": "rose_garrard"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "this_is_a_television_receiver"
-      },
-      {
-       "type": "atom",
-       "value": "mark_kidel"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "reservoir"
-      },
-      {
-       "type": "atom",
-       "value": "michael_opray"
       }
      ]
     ]
@@ -1412,11 +1412,11 @@
      [
       {
        "type": "atom",
-       "value": "hull_time_based_arts"
+       "value": "london_video_arts"
       },
       {
        "type": "atom",
-       "value": "ye_olde_black_boy"
+       "value": "little_newport_street_soho"
       }
      ],
      [
@@ -1432,11 +1432,11 @@
      [
       {
        "type": "atom",
-       "value": "london_video_arts"
+       "value": "hull_time_based_arts"
       },
       {
        "type": "atom",
-       "value": "little_newport_street_soho"
+       "value": "ye_olde_black_boy"
       }
      ]
     ]
@@ -1578,13 +1578,13 @@
      [
       {
        "type": "atom",
-       "value": "rose_garrard"
+       "value": "kevin_atherton"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "judith_goddard"
+       "value": "rose_garrard"
       }
      ]
     ]
@@ -1614,6 +1614,16 @@
      [
       {
        "type": "atom",
+       "value": "video_manifestation"
+      },
+      {
+       "type": "atom",
+       "value": "elsa_stansfield"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "locations_edinburgh"
       },
       {
@@ -1629,16 +1639,6 @@
       {
        "type": "atom",
        "value": "rose_garrard"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "video_manifestation"
-      },
-      {
-       "type": "atom",
-       "value": "elsa_stansfield"
       }
      ]
     ]
@@ -1661,19 +1661,19 @@
      [
       {
        "type": "atom",
-       "value": "paris"
+       "value": "maidstone_college_of_art"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "dundee"
+       "value": "new_york"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "supermarket_in_central_cardiff"
+       "value": "hayward"
       }
      ]
     ]
@@ -1737,31 +1737,31 @@
      [
       {
        "type": "atom",
-       "value": "one_of_these_days"
+       "value": "silver_lining"
       },
       {
        "type": "atom",
-       "value": "london_film_festival"
+       "value": "tate_liverpool"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "british_sculpture_out_of_the_sixties_1970"
+       "value": "madelon_hooykaas"
       },
       {
        "type": "atom",
-       "value": "ica_the_mall"
+       "value": "photographers_galleries_london"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "television_interview"
+       "value": "rose_garrard"
       },
       {
        "type": "atom",
-       "value": "edinburgh"
+       "value": "manchester_cornerhouse"
       }
      ]
     ]
@@ -1830,13 +1830,13 @@
      [
       {
        "type": "atom",
-       "value": "rewind_rose_garrard_interview"
+       "value": "rewind_anna_ridley_interview"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "rewind_anna_ridley_interview"
+       "value": "rewind_george_barber_interview"
       }
      ],
      [
@@ -1872,21 +1872,21 @@
      [
       {
        "type": "atom",
-       "value": "richard_baker"
-      },
-      {
-       "type": "atom",
-       "value": "this_is_a_television_receiver"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "kevin_atherton"
       },
       {
        "type": "atom",
        "value": "an_audience_s_new_clothes"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "richard_baker"
+      },
+      {
+       "type": "atom",
+       "value": "this_is_a_television_receiver"
       }
      ]
     ]
@@ -1950,11 +1950,21 @@
      [
       {
        "type": "atom",
-       "value": "rewind_mike_stubbs_interview"
+       "value": "rewind_anna_ridley_interview"
       },
       {
        "type": "string",
-       "value": "https://rewind.ac.uk/rewind/wp-content/uploads/sites/146/2021/03/MS510.pdf"
+       "value": "https://rewind.ac.uk/rewind/wp-content/uploads/sites/146/2021/03/AR505.pdf"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "rewind_george_barber_interview"
+      },
+      {
+       "type": "string",
+       "value": "https://rewind.ac.uk/rewind/wp-content/uploads/sites/146/2021/03/GB510.pdf"
       }
      ],
      [
@@ -1965,16 +1975,6 @@
       {
        "type": "string",
        "value": "https://rewind.ac.uk/rewind/wp-content/uploads/sites/146/2021/03/DC503.pdf"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "rewind_madelon_hooykaas_interview"
-      },
-      {
-       "type": "string",
-       "value": "https://rewind.ac.uk/rewind/wp-content/uploads/sites/146/2021/03/ESMH510.pdf"
       }
      ]
     ]
@@ -2004,11 +2004,11 @@
      [
       {
        "type": "atom",
-       "value": "peter_donebauer"
+       "value": "judith_goddard"
       },
       {
        "type": "atom",
-       "value": "portapak"
+       "value": "avid"
       }
      ],
      [
@@ -2028,7 +2028,7 @@
       },
       {
        "type": "atom",
-       "value": "black_and_white_portapak"
+       "value": "mechanical_transducer_device"
       }
      ]
     ]
@@ -2119,19 +2119,19 @@
      [
       {
        "type": "atom",
-       "value": "montreal_videotapes_retrospective_1988"
+       "value": "burning_bush"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "baltic"
+       "value": "london_film_festival"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "musica"
+       "value": "river_crossings_with_camerawork"
       }
      ]
     ]
@@ -2229,11 +2229,11 @@
      [
       {
        "type": "atom",
-       "value": "jan_van_eyck_academy"
+       "value": "lesley_greene"
       },
       {
        "type": "atom",
-       "value": "maastricht"
+       "value": "public_art_department_trust"
       }
      ],
      [
@@ -2243,7 +2243,7 @@
       },
       {
        "type": "atom",
-       "value": "birmingham_film_coop"
+       "value": "royal_college_of_art"
       }
      ],
      [
@@ -2253,7 +2253,7 @@
       },
       {
        "type": "atom",
-       "value": "werkleitz_gesellschaft"
+       "value": "man_act"
       }
      ]
     ]
@@ -2385,27 +2385,27 @@
      [
       {
        "type": "atom",
+       "value": "malvern_well_dressing_festival"
+      },
+      {
+       "type": "atom",
+       "value": "arts_council_of_great_britain"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "london_video_arts"
       },
       {
        "type": "atom",
-       "value": "gulbenkian_foundation"
+       "value": "arts_council_of_great_britain"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "mike_stubbs"
-      },
-      {
-       "type": "atom",
-       "value": "bbc"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "george_barber"
+       "value": "peter_donebauer"
       },
       {
        "type": "atom",
@@ -2439,11 +2439,21 @@
      [
       {
        "type": "atom",
-       "value": "mike_stubbs"
+       "value": "anna_ridley"
       },
       {
        "type": "atom",
-       "value": "miners_campaign_tapes"
+       "value": "video_show_at_the_serpentine_gallery_1975"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "kevin_atherton"
+      },
+      {
+       "type": "atom",
+       "value": "video_artists_on_tour"
       }
      ],
      [
@@ -2454,16 +2464,6 @@
       {
        "type": "atom",
        "value": "arts_lab"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "anna_ridley"
-      },
-      {
-       "type": "atom",
-       "value": "video_show_at_the_serpentine_gallery_1975"
       }
      ]
     ]
@@ -2571,11 +2571,11 @@
      [
       {
        "type": "atom",
-       "value": "silver_lining"
+       "value": "field_free_space"
       },
       {
        "type": "atom",
-       "value": "thames"
+       "value": "faraday_cage"
       }
      ],
      [
@@ -2591,11 +2591,11 @@
      [
       {
        "type": "atom",
-       "value": "field_free_space"
+       "value": "silver_lining"
       },
       {
        "type": "atom",
-       "value": "faraday_cage"
+       "value": "thames"
       }
      ]
     ]
@@ -2669,7 +2669,7 @@
      [
       {
        "type": "atom",
-       "value": "museum_of_memory_1"
+       "value": "shadow_pictures"
       },
       {
        "type": "atom",
@@ -2679,7 +2679,7 @@
      [
       {
        "type": "atom",
-       "value": "shadow_pictures"
+       "value": "museum_of_memory_1"
       },
       {
        "type": "atom",
@@ -2717,7 +2717,7 @@
       },
       {
        "type": "string",
-       "value": "Head of Department"
+       "value": "attendant"
       }
      ],
      [
@@ -2737,7 +2737,7 @@
       },
       {
        "type": "string",
-       "value": "attendant"
+       "value": "Head of Department"
       }
      ]
     ]
@@ -2801,21 +2801,21 @@
      [
       {
        "type": "atom",
-       "value": "studio_international"
-      },
-      {
-       "type": "atom",
-       "value": "richard_cork"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "serpentine_1975_show"
       },
       {
        "type": "atom",
        "value": "organisation_art_and_artists"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "studio_international"
+      },
+      {
+       "type": "atom",
+       "value": "richard_cork"
       }
      ]
     ]
@@ -2849,17 +2849,7 @@
       },
       {
        "type": "atom",
-       "value": "independent_media"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "between_the_lines"
-      },
-      {
-       "type": "atom",
-       "value": "the_sunday_times"
+       "value": "the_kitchen"
       }
      ],
      [
@@ -2870,6 +2860,16 @@
       {
        "type": "atom",
        "value": "art_and_artists"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "david_critchley"
+      },
+      {
+       "type": "atom",
+       "value": "studio_international"
       }
      ]
     ]
@@ -3012,21 +3012,21 @@
      [
       {
        "type": "atom",
-       "value": "judith_goddard"
-      },
-      {
-       "type": "atom",
-       "value": "london_video_arts"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "time_spent"
       },
       {
        "type": "atom",
        "value": "lva"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "judith_goddard"
+      },
+      {
+       "type": "atom",
+       "value": "london_video_arts"
       }
      ],
      [
@@ -3076,11 +3076,11 @@
      [
       {
        "type": "atom",
-       "value": "association_of_video_artists_in_the_netherlands"
+       "value": "malvern_spa_association"
       },
       {
        "type": "atom",
-       "value": "elsa_stansfield"
+       "value": "rose_garrard"
       }
      ],
      [
@@ -3154,17 +3154,7 @@
      [
       {
        "type": "atom",
-       "value": "stooky_bill_tv"
-      },
-      {
-       "type": "atom",
-       "value": "anna_ridley"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "this_is_a_television_receiver"
+       "value": "public_face_private_eye"
       },
       {
        "type": "atom",
@@ -3179,6 +3169,16 @@
       {
        "type": "atom",
        "value": "mark_kidel"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "stooky_bill_tv"
+      },
+      {
+       "type": "atom",
+       "value": "anna_ridley"
       }
      ]
     ]
@@ -3218,21 +3218,21 @@
      [
       {
        "type": "atom",
-       "value": "mike_stubbs"
+       "value": "rose_garrard"
       },
       {
        "type": "atom",
-       "value": "dundee"
+       "value": "dartington"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "rose_garrard"
+       "value": "mike_stubbs"
       },
       {
        "type": "atom",
-       "value": "corydon"
+       "value": "dundee"
       }
      ]
     ]
@@ -3266,7 +3266,17 @@
       },
       {
        "type": "atom",
-       "value": "sheffield"
+       "value": "dartington"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "david_hall"
+      },
+      {
+       "type": "atom",
+       "value": "saint_martins"
       }
      ],
      [
@@ -3277,16 +3287,6 @@
       {
        "type": "atom",
        "value": "worcestershire"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "kevin_atherton"
-      },
-      {
-       "type": "atom",
-       "value": "slade_school_of_fine_art"
       }
      ]
     ]
@@ -3330,7 +3330,7 @@
       },
       {
        "type": "atom",
-       "value": "the_royal_college"
+       "value": "belfast"
       }
      ],
      [
@@ -3340,7 +3340,7 @@
       },
       {
        "type": "atom",
-       "value": "belfast"
+       "value": "the_royal_college"
       }
      ]
     ]
@@ -3380,11 +3380,11 @@
      [
       {
        "type": "atom",
-       "value": "lighthouse"
+       "value": "cultural_quarter"
       },
       {
        "type": "atom",
-       "value": "gerald_mair"
+       "value": "ulf_langheinrich"
       }
      ],
      [
@@ -3394,7 +3394,7 @@
       },
       {
        "type": "atom",
-       "value": "ulf_langheinrich"
+       "value": "mark_fell_snd"
       }
      ]
     ]
@@ -3451,13 +3451,13 @@
      [
       {
        "type": "atom",
-       "value": "venetian_ghost"
+       "value": "taxi_driver_ii"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "taxi_driver_ii"
+       "value": "venetian_ghost"
       }
      ]
     ]
@@ -3487,7 +3487,7 @@
      [
       {
        "type": "atom",
-       "value": "compass"
+       "value": "the_video_stairs"
       },
       {
        "type": "year",
@@ -3497,21 +3497,21 @@
      [
       {
        "type": "atom",
-       "value": "zero_reaches_zeno"
+       "value": "vi_deo_volente"
       },
       {
        "type": "year",
-       "value": "1975"
+       "value": "1985"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "running_time"
+       "value": "the_garden_of_earthly_delights"
       },
       {
        "type": "year",
-       "value": "1979"
+       "value": "1991"
       }
      ]
     ]
@@ -3769,16 +3769,6 @@
       },
       {
        "type": "atom",
-       "value": "lesley_greene"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "kevin_atherton"
-      },
-      {
-       "type": "atom",
        "value": "josine_van_droffelaar"
       }
      ],
@@ -3789,7 +3779,17 @@
       },
       {
        "type": "atom",
-       "value": "vivian_lovell"
+       "value": "lesley_greene"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "kevin_atherton"
+      },
+      {
+       "type": "atom",
+       "value": "anna_ridley"
       }
      ]
     ]
@@ -3842,21 +3842,21 @@
      [
       {
        "type": "atom",
-       "value": "alistair_macintosh"
-      },
-      {
-       "type": "atom",
-       "value": "scottish_television"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "rose_garrard"
       },
       {
        "type": "atom",
        "value": "malvern_town_council"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "alistair_macintosh"
+      },
+      {
+       "type": "atom",
+       "value": "scottish_television"
       }
      ],
      [
@@ -4018,31 +4018,31 @@
      [
       {
        "type": "atom",
-       "value": "judith_goddard"
-      },
-      {
-       "type": "atom",
-       "value": "television_south_west"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "mike_stubbs"
-      },
-      {
-       "type": "atom",
-       "value": "channel_4"
-      }
-     ],
-     [
-      {
-       "type": "atom",
        "value": "yet_another_triangle"
       },
       {
        "type": "atom",
        "value": "tony_sinden"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "kevin_atherton"
+      },
+      {
+       "type": "atom",
+       "value": "weis_smals"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "peter_donebauer"
+      },
+      {
+       "type": "atom",
+       "value": "richard_monkhouse"
       }
      ]
     ]
@@ -4072,11 +4072,11 @@
      [
       {
        "type": "atom",
-       "value": "mike_stubbs"
+       "value": "elsa_stansfield"
       },
       {
        "type": "atom",
-       "value": "association_of_cinematographic_and_television_technicians"
+       "value": "association_of_video_artists_in_the_netherlands"
       }
      ],
      [
@@ -4130,7 +4130,7 @@
       },
       {
        "type": "string",
-       "value": "cinema"
+       "value": "cinema at Arts Lab"
       }
      ],
      [
@@ -4140,7 +4140,7 @@
       },
       {
        "type": "string",
-       "value": "cinema at Arts Lab"
+       "value": "cinema"
       }
      ]
     ]
@@ -4170,31 +4170,31 @@
      [
       {
        "type": "atom",
-       "value": "sea_of_light"
+       "value": "magnetic_north"
       },
       {
        "type": "atom",
-       "value": "chapter_arts_centre"
+       "value": "umea"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "zero_reaches_zeno"
+       "value": "incidents_in_a_garden"
       },
       {
        "type": "atom",
-       "value": "oval_house"
+       "value": "acme_gallery"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "sea_of_light"
+       "value": "sphere"
       },
       {
        "type": "atom",
-       "value": "cardiff"
+       "value": "ballymun_park_in_dublin"
       }
      ]
     ]
@@ -4224,6 +4224,16 @@
      [
       {
        "type": "atom",
+       "value": "george_barber"
+      },
+      {
+       "type": "atom",
+       "value": "terry_flaxton"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "peter_donebauer"
       },
       {
@@ -4239,16 +4249,6 @@
       {
        "type": "atom",
        "value": "flextech"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "david_hall"
-      },
-      {
-       "type": "atom",
-       "value": "kays_laboratory_soho"
       }
      ]
     ]
@@ -4278,31 +4278,31 @@
      [
       {
        "type": "atom",
+       "value": "kevin_atherton"
+      },
+      {
+       "type": "atom",
+       "value": "voice"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "running_time"
       },
       {
        "type": "atom",
-       "value": "photographic_images"
+       "value": "sound"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "motion_parallax"
+       "value": "madelon_hooykaas"
       },
       {
        "type": "atom",
-       "value": "film"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "flying_time"
-      },
-      {
-       "type": "atom",
-       "value": "editing"
+       "value": "polaroid_photography"
       }
      ]
     ]
@@ -4437,27 +4437,27 @@
       },
       {
        "type": "atom",
-       "value": "london_video_arts"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "judith_goddard"
-      },
-      {
-       "type": "atom",
-       "value": "duncan_of_jordanstone_college_of_art_and_design"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "judith_goddard"
-      },
-      {
-       "type": "atom",
        "value": "slade_school_of_fine_art"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "david_hall"
+      },
+      {
+       "type": "atom",
+       "value": "studio_in_penicuik"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "judith_goddard"
+      },
+      {
+       "type": "atom",
+       "value": "video_residency_in_maidstone"
       }
      ]
     ]
@@ -4507,11 +4507,11 @@
      [
       {
        "type": "atom",
-       "value": "peter_donebauer"
+       "value": "judith_goddard"
       },
       {
        "type": "atom",
-       "value": "hans_jenning"
+       "value": "t_s_eliot"
       }
      ]
     ]
@@ -4541,6 +4541,16 @@
      [
       {
        "type": "atom",
+       "value": "nick_serota"
+      },
+      {
+       "type": "atom",
+       "value": "museum_of_modern_art_oxford"
+      }
+     ],
+     [
+      {
+       "type": "atom",
        "value": "madelon_hooykaas"
       },
       {
@@ -4556,16 +4566,6 @@
       {
        "type": "atom",
        "value": "malvern_spa_association"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "kevin_atherton"
-      },
-      {
-       "type": "atom",
-       "value": "fine_art_media_department"
       }
      ]
     ]
@@ -4609,17 +4609,17 @@
       },
       {
        "type": "atom",
-       "value": "sarah_kent"
+       "value": "waldemar_januszczak"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "scratch_video_volume_1"
+       "value": "rose_garrard"
       },
       {
        "type": "atom",
-       "value": "michael_o_pray"
+       "value": "john_roberts"
       }
      ]
     ]
@@ -4683,17 +4683,7 @@
      [
       {
        "type": "atom",
-       "value": "david_hall"
-      },
-      {
-       "type": "atom",
-       "value": "locations_edinburgh"
-      }
-     ],
-     [
-      {
-       "type": "atom",
-       "value": "ulrike_rosenbach"
+       "value": "joan_jonas"
       },
       {
        "type": "atom",
@@ -4703,11 +4693,21 @@
      [
       {
        "type": "atom",
-       "value": "mick_hartney"
+       "value": "john_latham"
       },
       {
        "type": "atom",
-       "value": "video_manifestation"
+       "value": "jan_van_eyck_academy"
+      }
+     ],
+     [
+      {
+       "type": "atom",
+       "value": "bridget_riley"
+      },
+      {
+       "type": "atom",
+       "value": "jan_van_eyck_academy"
       }
      ]
     ]
@@ -4730,19 +4730,19 @@
      [
       {
        "type": "atom",
-       "value": "david_curtis"
+       "value": "steve_reich"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "stephen_willats"
+       "value": "barbara_stevini"
       }
      ],
      [
       {
        "type": "atom",
-       "value": "don_pennebaker"
+       "value": "belinda_williams"
       }
      ]
     ]
@@ -4897,41 +4897,11 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "david_critchley"
+      "value": "mike_stubbs"
      },
      "Work": {
       "type": "atom",
-      "value": "static_acceleration"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "running_time"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "museum_of_memory_1"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "television_interview"
+      "value": "contortions"
      }
     },
     {
@@ -4941,27 +4911,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "field_free_space"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "an_audience_s_new_clothes"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "lyrical_doubt"
+      "value": "one_of_these_days"
      }
     },
     {
@@ -4971,27 +4921,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "running_time"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "between_the_lines"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "museum_of_memory_1"
+      "value": "on_boundaries"
      }
     },
     {
@@ -5007,911 +4937,11 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "mirror"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
       "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "absence_of_satan"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "monologues"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_video_volume_1"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vi_deo_volente"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "all_the_pieces_i_never_did"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "motion_parallax"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "sea_of_light"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_wind_works"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "venetian_ghost"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "shadow_pictures"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "from_the_museum_of_memory"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "naval_death"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "luminous_portrait"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "yes_frank_no_smoke"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_wind_works"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "monument_value_lost"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tape_tape"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "universal_man_in_forty_five_tasks"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "peter_donebauer"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "mandala"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "zero_reaches_zeno"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "gallery_guide"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "compass"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "incidents_in_a_garden"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "celtic_in_mind"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "pieces_i_never_did"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "minutiae"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_tape"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "video_void"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "pandora_the_bringer_of_gifts"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "shadow_pictures"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "cultural_quarter"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "elsas_article_on_memory"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "josine_van_droffelaar"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "audio_video_installations_catalogue"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "eve_arnold"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "behind_the_veil"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_garden_of_earthly_delights"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "time_spent"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vi_deo_volente"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "sea_of_light"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "shouting_match"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_force_behind_this_movement"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "on_boundaries"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tumbled_frame"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "passing_ship"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "one_of_these_days"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "homing"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "lighthouse"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "bill_viola"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "anthem"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_force_behind_this_movement"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "upside_down"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "one_of_these_days"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "split_seconds"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "cooking_with_katie"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "peter_donebauer"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "videokalos"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_pieces"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "flying_time"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "river_sky"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "waiter_there_is_a_fly_on_my_wall"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "ian_breakwell"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "continuous_diary"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vertical"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "reservoir"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "whats_it_to_you"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "revision"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "split_seconds"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "walking_off_court"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "cradle_to_grave"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "changing"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "from_the_museum_of_memory"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_signs_of_la"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "hooykaas_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "two_sides_of_a_story"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "revision"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "deep_looking"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tv_interruptions"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "contortions"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "refusing_potatoes"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "three_minute_16_millimetre_film_of_kevin_atherton_as_a_boxer"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "in_two_minds"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "flying_time"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "move_towards_the_verticality_of_the_horizon"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "yet_another_triangle"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "instruction_limitation"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "whats_it_to_you"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "anna_ridley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tumble_frame"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "american_landscapes"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "automotive_action_painting"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "gina_czarnecki"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "lighthouse"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "another_sphere"
+      "value": "taxi_driver_ii"
      }
     },
     {
@@ -5927,71 +4957,21 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "joan_jonas"
+      "value": "ian_breakwell"
      },
      "Work": {
       "type": "atom",
-      "value": "vertical_roll"
+      "value": "continuous_diary"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "joanna_millet"
+      "value": "judith_goddard"
      },
      "Work": {
       "type": "atom",
-      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "time_check"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "zg_presents"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "peter_donebauer"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "entering"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "gift"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "deep_looking"
+      "value": "american_landscapes"
      }
     },
     {
@@ -6001,77 +4981,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "day_for_night"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_eleventh_hour"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "compass"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tumble_frame"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "video_void"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "on_boundaries"
+      "value": "the_force_behind_this_movement"
      }
     },
     {
@@ -6091,7 +5001,37 @@
      },
      "Work": {
       "type": "atom",
-      "value": "inside_outside"
+      "value": "compass"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vi_deo_volente"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "hooykaas_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "two_sides_of_a_story"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
      }
     },
     {
@@ -6101,7 +5041,27 @@
      },
      "Work": {
       "type": "atom",
-      "value": "this_is_a_television_receiver"
+      "value": "motion_parallax"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "museum_of_memory_1"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "revision"
      }
     },
     {
@@ -6117,21 +5077,21 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "field_free_space"
+      "value": "the_greatest_hits_of_scratch_video"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "elsa_stansfield"
      },
      "Work": {
       "type": "atom",
-      "value": "inside_outside"
+      "value": "revision"
      }
     },
     {
@@ -6141,27 +5101,67 @@
      },
      "Work": {
       "type": "atom",
-      "value": "taxi_driver_ii"
+      "value": "the_signs_of_la"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "david_critchley"
+      "value": "judith_goddard"
      },
      "Work": {
       "type": "atom",
-      "value": "recoil"
+      "value": "descry"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "kevin_atherton"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "brixton_pieces"
+      "value": "automotive_action_painting"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "joanna_millet"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "naval_death"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "from_the_museum_of_memory"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "lighthouse"
      }
     },
     {
@@ -6171,7 +5171,37 @@
      },
      "Work": {
       "type": "atom",
-      "value": "magnetic_north"
+      "value": "on_boundaries"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "zero_reaches_zeno"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "reservoir"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "an_audience_s_new_clothes"
      }
     },
     {
@@ -6187,11 +5217,141 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "madelon_hooykaas"
      },
      "Work": {
       "type": "atom",
-      "value": "descry"
+      "value": "shadow_pictures"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "museum_of_memory_1"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "split_seconds"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "walking_off_court"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "this_is_a_television_receiver"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tv_interruptions"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "static_acceleration"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tumbled_frame"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "deep_looking"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "waiter_there_is_a_fly_on_my_wall"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "zg_presents"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "inside_outside"
      }
     },
     {
@@ -6211,7 +5371,507 @@
      },
      "Work": {
       "type": "atom",
-      "value": "the_greatest_hits_of_scratch_video"
+      "value": "scratch_pieces"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "field_free_space"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "video_void"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "recoil"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "flying_time"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "yet_another_triangle"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "lyrical_doubt"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "all_the_pieces_i_never_did"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "incidents_in_a_garden"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "pieces_i_never_did"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_wind_works"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "josine_van_droffelaar"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "audio_video_installations_catalogue"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "pandora_the_bringer_of_gifts"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tumble_frame"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "time_spent"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "in_two_minds"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "scratch_video_volume_1"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_tape"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "television_interview"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "instruction_limitation"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "from_the_museum_of_memory"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_wind_works"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vertical"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "mirror"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "eve_arnold"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "behind_the_veil"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "yes_frank_no_smoke"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_garden_of_earthly_delights"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "luminous_portrait"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "move_towards_the_verticality_of_the_horizon"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "cooking_with_katie"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "another_sphere"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "venetian_ghost"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "sea_of_light"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "cradle_to_grave"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "river_sky"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "refusing_potatoes"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "anna_ridley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tumble_frame"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "brixton_pieces"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vi_deo_volente"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "whats_it_to_you"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "flying_time"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "gallery_guide"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "peter_donebauer"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "videokalos"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "passing_ship"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "minutiae"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "sea_of_light"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "time_check"
      }
     },
     {
@@ -6222,6 +5882,346 @@
      "Work": {
       "type": "atom",
       "value": "any_questions"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "deep_looking"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "upside_down"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "cultural_quarter"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_eleventh_hour"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "bill_viola"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "anthem"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "one_of_these_days"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "between_the_lines"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "gina_czarnecki"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "lighthouse"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "compass"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "video_void"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "celtic_in_mind"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "inside_outside"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "elsas_article_on_memory"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "joan_jonas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vertical_roll"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "peter_donebauer"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "mandala"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "running_time"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_force_behind_this_movement"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "absence_of_satan"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tape_tape"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "gift"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "monument_value_lost"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "shouting_match"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "homing"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "monologues"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "three_minute_16_millimetre_film_of_kevin_atherton_as_a_boxer"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "running_time"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "shadow_pictures"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "universal_man_in_forty_five_tasks"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "whats_it_to_you"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "changing"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "magnetic_north"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "split_seconds"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "field_free_space"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "peter_donebauer"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "entering"
      }
     }
    ],
@@ -6242,42 +6242,6 @@
     {
      "Work": {
       "type": "atom",
-      "value": "the_garden_of_earthly_delights"
-     }
-    },
-    {
-     "Work": {
-      "type": "atom",
-      "value": "lyrical_doubt"
-     }
-    },
-    {
-     "Work": {
-      "type": "atom",
-      "value": "monument_value_lost"
-     }
-    },
-    {
-     "Work": {
-      "type": "atom",
-      "value": "descry"
-     }
-    },
-    {
-     "Work": {
-      "type": "atom",
-      "value": "reservoir"
-     }
-    },
-    {
-     "Work": {
-      "type": "atom",
-      "value": "american_landscapes"
-     }
-    },
-    {
-     "Work": {
-      "type": "atom",
       "value": "mirror"
      }
     },
@@ -6290,13 +6254,49 @@
     {
      "Work": {
       "type": "atom",
-      "value": "electron"
+      "value": "descry"
+     }
+    },
+    {
+     "Work": {
+      "type": "atom",
+      "value": "american_landscapes"
+     }
+    },
+    {
+     "Work": {
+      "type": "atom",
+      "value": "lyrical_doubt"
      }
     },
     {
      "Work": {
       "type": "atom",
       "value": "time_spent"
+     }
+    },
+    {
+     "Work": {
+      "type": "atom",
+      "value": "electron"
+     }
+    },
+    {
+     "Work": {
+      "type": "atom",
+      "value": "monument_value_lost"
+     }
+    },
+    {
+     "Work": {
+      "type": "atom",
+      "value": "the_garden_of_earthly_delights"
+     }
+    },
+    {
+     "Work": {
+      "type": "atom",
+      "value": "reservoir"
      }
     }
    ],
@@ -6319,25 +6319,39 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "rose_garrard"
+      "value": "david_critchley"
      },
      "Work": {
       "type": "atom",
-      "value": "pandora_the_bringer_of_gifts"
+      "value": "yet_another_triangle"
      },
      "Gallery": {
       "type": "atom",
-      "value": "tv_south_west"
+      "value": "serpentine_gallery"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "rose_garrard"
+      "value": "david_critchley"
      },
      "Work": {
       "type": "atom",
-      "value": "incidents_in_a_garden"
+      "value": "pieces_i_never_did"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "lva"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "pieces_i_never_did"
      },
      "Gallery": {
       "type": "atom",
@@ -6347,15 +6361,757 @@
     {
      "Artist": {
       "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "cradle_to_grave"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "british_museum"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "dundee"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "visual_research_centre_in_dundee_contemporary_arts"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "botanical_garden_in_montreal"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "vondelpark"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "montreal"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "sea_of_light"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "chapter_arts_centre"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "running_time"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "retrospective_festivals"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "flying_time"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "sidney_biennale"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "flying_time"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "tate"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "one_of_these_days"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "london_film_festival"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vi_deo_volente"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "de_appel"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh_abbey"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "calton_hill"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "whats_it_to_you"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "third_eye_centre"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "deep_looking"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "netherlands_representation_in_south_korea_2005"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "video_void"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "the_kitchen"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "compass"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "luminous_image"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "lyc_museum_banks"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "lyc_museum"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "teesside_college_of_art"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "joanna_millet"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "river_crossings_with_camerawork"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "peter_donebauer"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "videokalos"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "second_house_bbc"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "this_is_a_television_receiver"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "bbc_2"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tv_interruptions"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "hayward_gallery"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_hall"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tv_interruptions"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "ino_seventy"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "flying_time"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "sidney_biennale"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "flying_time"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "tate"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vi_deo_volente"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "de_appel"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "one_of_these_days"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "london_film_festival"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh_abbey"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "intercom_island"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "calton_hill"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "whats_it_to_you"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "third_eye_centre"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "lyc_museum_banks"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "lyc_museum"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "teesside_college_of_art"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "running_time"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "retrospective_festivals"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "compass"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "luminous_image"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "sea_of_light"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "chapter_arts_centre"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "deep_looking"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "netherlands_representation_in_south_korea_2005"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "dundee"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "visual_research_centre_in_dundee_contemporary_arts"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "botanical_garden_in_montreal"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "vondelpark"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "day_for_night"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "montreal"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "video_void"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "the_kitchen"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "scratch_video_volume_1"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh_television_festival"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_signs_of_la"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "westminster_london_west_gallery"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "shouting_match"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "open_eye_gallery_liverpool"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "scratch_video_volume_2"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh_television_festival"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "automotive_action_painting"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "tate"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
       "value": "rose_garrard"
      },
      "Work": {
       "type": "atom",
-      "value": "celtic_in_mind"
+      "value": "tumbled_frame"
      },
      "Gallery": {
       "type": "atom",
-      "value": "glasgow_1990"
+      "value": "channel_4"
      }
     },
     {
@@ -6393,11 +7149,193 @@
      },
      "Work": {
       "type": "atom",
-      "value": "tumbled_frame"
+      "value": "incidents_in_a_garden"
      },
      "Gallery": {
       "type": "atom",
-      "value": "channel_4"
+      "value": "acme_gallery"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "pandora_the_bringer_of_gifts"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "tv_south_west"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "celtic_in_mind"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "glasgow_1990"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "television_interview"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "southampton"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "television_interview"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "ikon_gallery_birmingham"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "television_interview"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "british_art_show_ii"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "television_interview"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "edinburgh"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "video_times"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "ikon_gallery_birmingham"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "an_audience_s_new_clothes"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "un_certain_art_anglais"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "kevin_atherton"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "an_audience_s_new_clothes"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "musee_d_art_moderne"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "homing"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "british_tv"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "homing"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "tate"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "river_crossings_with_camerawork"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "mirror"
+     },
+     "Gallery": {
+      "type": "atom",
+      "value": "estonia"
      }
     },
     {
@@ -6425,7 +7363,7 @@
      },
      "Gallery": {
       "type": "atom",
-      "value": "kettles_yard"
+      "value": "kunstburger"
      }
     },
     {
@@ -6439,7 +7377,7 @@
      },
      "Gallery": {
       "type": "atom",
-      "value": "kunstburger"
+      "value": "kettles_yard"
      }
     },
     {
@@ -6482,944 +7420,6 @@
      "Gallery": {
       "type": "atom",
       "value": "tate_liverpool"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "mirror"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "estonia"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "peter_donebauer"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "videokalos"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "second_house_bbc"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "an_audience_s_new_clothes"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "musee_d_art_moderne"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "an_audience_s_new_clothes"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "un_certain_art_anglais"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "video_times"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "ikon_gallery_birmingham"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "television_interview"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "southampton"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "television_interview"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "ikon_gallery_birmingham"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "television_interview"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "television_interview"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "british_art_show_ii"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "video_void"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "the_kitchen"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "compass"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "luminous_image"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "botanical_garden_in_montreal"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "visual_research_centre_in_dundee_contemporary_arts"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "montreal"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "dundee"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "vondelpark"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "calton_hill"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh_abbey"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "sea_of_light"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "chapter_arts_centre"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "running_time"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "retrospective_festivals"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "flying_time"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "tate"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "flying_time"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "sidney_biennale"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "one_of_these_days"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "london_film_festival"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "whats_it_to_you"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "third_eye_centre"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "teesside_college_of_art"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "lyc_museum_banks"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "lyc_museum"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "deep_looking"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "netherlands_representation_in_south_korea_2005"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vi_deo_volente"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "de_appel"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "cradle_to_grave"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "british_museum"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "pieces_i_never_did"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "acme_gallery"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "pieces_i_never_did"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "lva"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "yet_another_triangle"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "serpentine_gallery"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "joanna_millet"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "river_crossings_with_camerawork"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vi_deo_volente"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "de_appel"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "video_void"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "the_kitchen"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "running_time"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "retrospective_festivals"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "sea_of_light"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "chapter_arts_centre"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "flying_time"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "tate"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "flying_time"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "sidney_biennale"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "compass"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "luminous_image"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "whats_it_to_you"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "third_eye_centre"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "one_of_these_days"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "london_film_festival"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "deep_looking"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "netherlands_representation_in_south_korea_2005"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "calton_hill"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "intercom_island"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh_abbey"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "botanical_garden_in_montreal"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "visual_research_centre_in_dundee_contemporary_arts"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "montreal"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "dundee"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "day_for_night"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "vondelpark"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "teesside_college_of_art"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "lyc_museum_banks"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "horizontal_flow"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "lyc_museum"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "shouting_match"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "open_eye_gallery_liverpool"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_video_volume_1"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh_television_festival"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_video_volume_2"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "edinburgh_television_festival"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "automotive_action_painting"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "tate"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_signs_of_la"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "westminster_london_west_gallery"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "this_is_a_television_receiver"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "bbc_2"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tv_interruptions"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "ino_seventy"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tv_interruptions"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "hayward_gallery"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "river_crossings_with_camerawork"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "homing"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "british_tv"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "homing"
-     },
-     "Gallery": {
-      "type": "atom",
-      "value": "tate"
      }
     }
    ],
@@ -7512,6 +7512,34 @@
     {
      "Artist": {
       "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vi_deo_volente"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1985"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "vi_deo_volente"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1985"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
       "value": "george_barber"
      },
      "Work": {
@@ -7530,34 +7558,6 @@
      },
      "Work": {
       "type": "atom",
-      "value": "vi_deo_volente"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1985"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vi_deo_volente"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1985"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
       "value": "compass"
      },
      "Y": {
@@ -7568,7 +7568,7 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "elsa_stansfield"
      },
      "Work": {
       "type": "atom",
@@ -7596,6 +7596,34 @@
     {
      "Artist": {
       "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "from_the_museum_of_memory"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1983"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "from_the_museum_of_memory"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1983"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
       "value": "mike_stubbs"
      },
      "Work": {
@@ -7614,34 +7642,6 @@
      },
      "Work": {
       "type": "atom",
-      "value": "from_the_museum_of_memory"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1983"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "elsa_stansfield"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "from_the_museum_of_memory"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1983"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
       "value": "magnetic_north"
      },
      "Y": {
@@ -7666,20 +7666,6 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "inside_outside"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1982"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
       "value": "elsa_stansfield"
      },
      "Work": {
@@ -7695,6 +7681,20 @@
      "Artist": {
       "type": "atom",
       "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "inside_outside"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1982"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "elsa_stansfield"
      },
      "Work": {
       "type": "atom",
@@ -7708,7 +7708,7 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "elsa_stansfield"
+      "value": "madelon_hooykaas"
      },
      "Work": {
       "type": "atom",
@@ -7806,11 +7806,11 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "david_critchley"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "zero_reaches_zeno"
+      "value": "tape_tape"
      },
      "Y": {
       "type": "year",
@@ -7825,6 +7825,20 @@
      "Work": {
       "type": "atom",
       "value": "move_towards_the_verticality_of_the_horizon"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1975"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "zero_reaches_zeno"
      },
      "Y": {
       "type": "year",
@@ -7867,20 +7881,6 @@
      "Work": {
       "type": "atom",
       "value": "whats_it_to_you"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1975"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tape_tape"
      },
      "Y": {
       "type": "year",
@@ -7949,7 +7949,7 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "elsa_stansfield"
      },
      "Work": {
       "type": "atom",
@@ -7963,7 +7963,7 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "elsa_stansfield"
+      "value": "madelon_hooykaas"
      },
      "Work": {
       "type": "atom",
@@ -8061,11 +8061,11 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "david_critchley"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "zero_reaches_zeno"
+      "value": "tape_tape"
      },
      "Y": {
       "type": "year",
@@ -8080,6 +8080,20 @@
      "Work": {
       "type": "atom",
       "value": "move_towards_the_verticality_of_the_horizon"
+     },
+     "Y": {
+      "type": "year",
+      "value": "1975"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "zero_reaches_zeno"
      },
      "Y": {
       "type": "year",
@@ -8122,20 +8136,6 @@
      "Work": {
       "type": "atom",
       "value": "whats_it_to_you"
-     },
-     "Y": {
-      "type": "year",
-      "value": "1975"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "tape_tape"
      },
      "Y": {
       "type": "year",
@@ -8201,7 +8201,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "static_acceleration"
+      "value": "recoil"
      }
     },
     {
@@ -8211,7 +8211,17 @@
      },
      "Work": {
       "type": "atom",
-      "value": "recoil"
+      "value": "yet_another_triangle"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "static_acceleration"
      }
     },
     {
@@ -8231,7 +8241,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "all_the_pieces_i_never_did"
+      "value": "changing"
      }
     },
     {
@@ -8241,7 +8251,17 @@
      },
      "Work": {
       "type": "atom",
-      "value": "cradle_to_grave"
+      "value": "move_towards_the_verticality_of_the_horizon"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "david_critchley"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "all_the_pieces_i_never_did"
      }
     },
     {
@@ -8271,27 +8291,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "move_towards_the_verticality_of_the_horizon"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "yet_another_triangle"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_critchley"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "changing"
+      "value": "cradle_to_grave"
      }
     },
     {
@@ -8302,16 +8302,6 @@
      "Work": {
       "type": "atom",
       "value": "motion_parallax"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "david_hall"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "vertical"
      }
     },
     {
@@ -8347,41 +8337,11 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "george_barber"
+      "value": "david_hall"
      },
      "Work": {
       "type": "atom",
-      "value": "shouting_match"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "taxi_driver_ii"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_video_volume_1"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "yes_frank_no_smoke"
+      "value": "vertical"
      }
     },
     {
@@ -8401,6 +8361,16 @@
      },
      "Work": {
       "type": "atom",
+      "value": "scratch_video_volume_1"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
       "value": "walking_off_court"
      }
     },
@@ -8411,87 +8381,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "minutiae"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "upside_down"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "river_sky"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "passing_ship"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_pieces"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "scratch_video_volume_2"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "automotive_action_painting"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "absence_of_satan"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "george_barber"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "monologues"
+      "value": "the_signs_of_la"
      }
     },
     {
@@ -8511,6 +8401,56 @@
      },
      "Work": {
       "type": "atom",
+      "value": "scratch_pieces"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "absence_of_satan"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "shouting_match"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "passing_ship"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "upside_down"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "george_barber"
+     },
+     "Work": {
+      "type": "atom",
       "value": "the_greatest_hits_of_scratch_video"
      }
     },
@@ -8521,67 +8461,67 @@
      },
      "Work": {
       "type": "atom",
-      "value": "the_signs_of_la"
+      "value": "scratch_video_volume_2"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "the_garden_of_earthly_delights"
+      "value": "taxi_driver_ii"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "lyrical_doubt"
+      "value": "yes_frank_no_smoke"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "monument_value_lost"
+      "value": "automotive_action_painting"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "descry"
+      "value": "monologues"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "reservoir"
+      "value": "minutiae"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "judith_goddard"
+      "value": "george_barber"
      },
      "Work": {
       "type": "atom",
-      "value": "american_landscapes"
+      "value": "river_sky"
      }
     },
     {
@@ -8611,7 +8551,27 @@
      },
      "Work": {
       "type": "atom",
-      "value": "electron"
+      "value": "descry"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "american_landscapes"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "lyrical_doubt"
      }
     },
     {
@@ -8627,11 +8587,41 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "kevin_atherton"
+      "value": "judith_goddard"
      },
      "Work": {
       "type": "atom",
-      "value": "any_questions"
+      "value": "electron"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "monument_value_lost"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_garden_of_earthly_delights"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "judith_goddard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "reservoir"
      }
     },
     {
@@ -8641,37 +8631,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "another_sphere"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_eleventh_hour"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "brixton_pieces"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "an_audience_s_new_clothes"
+      "value": "television_interview"
      }
     },
     {
@@ -8691,7 +8651,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "tape_tape"
+      "value": "another_sphere"
      }
     },
     {
@@ -8711,17 +8671,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "the_tape"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "kevin_atherton"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "in_two_minds"
+      "value": "brixton_pieces"
      }
     },
     {
@@ -8741,117 +8691,57 @@
      },
      "Work": {
       "type": "atom",
-      "value": "television_interview"
+      "value": "any_questions"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "shadow_pictures"
+      "value": "the_tape"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "inside_outside"
+      "value": "tape_tape"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "vi_deo_volente"
+      "value": "in_two_minds"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "video_void"
+      "value": "the_eleventh_hour"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "kevin_atherton"
      },
      "Work": {
       "type": "atom",
-      "value": "running_time"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "from_the_museum_of_memory"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "the_force_behind_this_movement"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "split_seconds"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "on_boundaries"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "magnetic_north"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "sea_of_light"
+      "value": "an_audience_s_new_clothes"
      }
     },
     {
@@ -8871,7 +8761,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "the_wind_works"
+      "value": "shadow_pictures"
      }
     },
     {
@@ -8881,37 +8771,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "compass"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "whats_it_to_you"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "revision"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "museum_of_memory_1"
+      "value": "vi_deo_volente"
      }
     },
     {
@@ -8931,16 +8791,6 @@
      },
      "Work": {
       "type": "atom",
-      "value": "deep_looking"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "madelon_hooykaas"
-     },
-     "Work": {
-      "type": "atom",
       "value": "intercom_island"
      }
     },
@@ -8951,7 +8801,147 @@
      },
      "Work": {
       "type": "atom",
-      "value": "field_free_space"
+      "value": "museum_of_memory_1"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_force_behind_this_movement"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "whats_it_to_you"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "horizontal_flow"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "on_boundaries"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "revision"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "from_the_museum_of_memory"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "inside_outside"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "running_time"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "magnetic_north"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "compass"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "the_wind_works"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "split_seconds"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "sea_of_light"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "deep_looking"
      }
     },
     {
@@ -8971,7 +8961,17 @@
      },
      "Work": {
       "type": "atom",
-      "value": "horizontal_flow"
+      "value": "field_free_space"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "madelon_hooykaas"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "video_void"
      }
     },
     {
@@ -9001,7 +9001,17 @@
      },
      "Work": {
       "type": "atom",
-      "value": "cooking_with_katie"
+      "value": "zg_presents"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "cultural_quarter"
      }
     },
     {
@@ -9021,27 +9031,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
       "value": "gift"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "mike_stubbs"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "waiter_there_is_a_fly_on_my_wall"
      }
     },
     {
@@ -9061,7 +9051,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "zg_presents"
+      "value": "what_the_eye_doesn_t_see_post_industrial_studies_number_1"
      }
     },
     {
@@ -9071,7 +9061,17 @@
      },
      "Work": {
       "type": "atom",
-      "value": "cultural_quarter"
+      "value": "cooking_with_katie"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "waiter_there_is_a_fly_on_my_wall"
      }
     },
     {
@@ -9082,16 +9082,6 @@
      "Work": {
       "type": "atom",
       "value": "brewing"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "peter_donebauer"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "mandala"
      }
     },
     {
@@ -9117,11 +9107,11 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "rose_garrard"
+      "value": "peter_donebauer"
      },
      "Work": {
       "type": "atom",
-      "value": "pandora_the_bringer_of_gifts"
+      "value": "mandala"
      }
     },
     {
@@ -9131,27 +9121,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "incidents_in_a_garden"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "celtic_in_mind"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "rose_garrard"
-     },
-     "Work": {
-      "type": "atom",
-      "value": "between_the_lines"
+      "value": "universal_man_in_forty_five_tasks"
      }
     },
     {
@@ -9171,7 +9141,7 @@
      },
      "Work": {
       "type": "atom",
-      "value": "tumble_frame"
+      "value": "between_the_lines"
      }
     },
     {
@@ -9181,7 +9151,37 @@
      },
      "Work": {
       "type": "atom",
-      "value": "universal_man_in_forty_five_tasks"
+      "value": "incidents_in_a_garden"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "pandora_the_bringer_of_gifts"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "celtic_in_mind"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "rose_garrard"
+     },
+     "Work": {
+      "type": "atom",
+      "value": "tumble_frame"
      }
     }
    ],
@@ -9208,31 +9208,19 @@
     {
      "Artist": {
       "type": "atom",
-      "value": "rose_garrard"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
-      "value": "judith_goddard"
-     }
-    },
-    {
-     "Artist": {
-      "type": "atom",
       "value": "kevin_atherton"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "madelon_hooykaas"
+      "value": "rose_garrard"
      }
     },
     {
      "Artist": {
       "type": "atom",
-      "value": "mike_stubbs"
+      "value": "madelon_hooykaas"
      }
     },
     {
@@ -9250,6 +9238,12 @@
     {
      "Artist": {
       "type": "atom",
+      "value": "judith_goddard"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
       "value": "george_barber"
      }
     },
@@ -9257,6 +9251,12 @@
      "Artist": {
       "type": "atom",
       "value": "anna_ridley"
+     }
+    },
+    {
+     "Artist": {
+      "type": "atom",
+      "value": "mike_stubbs"
      }
     }
    ],

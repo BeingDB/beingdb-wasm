@@ -4,7 +4,7 @@
   "file": "rewind.browser.json",
   "format": "beingdb-logical-pack-view",
   "formatVersion": 0,
-  "sha256": "ef2ad438ff9897b7e1ab3c30d90fd347037077bcbb09f5587827a321fc851ee2",
+  "sha256": "7b07a5816f602ee3e9194bcd23e455b07b3152ae82ba44a9f2a64cb4bc1bf514",
   "bytes": 630210,
   "environmentFingerprint": "sha256:1776a24bf2ec6c06c37a7d7b74e5301f9dd0ab7894389beece411d9dbb23f1c1",
   "languageVersion": "beingdb-dsl/1",
@@ -12,11 +12,11 @@
   "facts": 1778,
   "source": {
     "repository": "https://github.com/beingdb/beingdb-rewind-interviews.git",
-    "commit": "a561d791c3500778d9d1d210ca4fcfc353218eeb"
+    "commit": "363a55244b34de63e95d22786ecc90a3a77768e5"
   },
   "beingdb": {
     "repository": "https://github.com/beingdb/beingdb.git",
-    "commit": "b100366aa81a0169714be88506d091a72403dd27",
+    "commit": "12431ab4fbf9025455898653099c0d582e724f4a",
     "dirty": false
   }
 }
