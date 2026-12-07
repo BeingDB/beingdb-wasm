@@ -16,7 +16,7 @@
   },
   "beingdb": {
     "repository": "https://github.com/beingdb/beingdb.git",
-    "commit": "6d5757157553b3ae28c17d93154036cc966e2af2",
+    "commit": "145ecf98f9d6d014f7d33afd30f489adbbc0f775",
     "dirty": false
   }
 }
