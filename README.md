@@ -10,7 +10,7 @@ queries in their browser.
 
 - **The real engine.** BeingDB's parser, validator, planner, evaluator,
   diagnostics and proven repairs run unchanged in the browser, and responses
-  are tested to match the native `beingdb serve` exactly.
+  are tested to match native BeingDB exactly.
 - **Static hosting.** No database server to run, secure or pay for. A site is
   a few small files plus your data.
 - **Nothing to install for your users**, and nothing beyond Node for you: no
@@ -208,7 +208,7 @@ Current Chrome and other Chromium browsers, Firefox and Safari. The release buil
   medium datasets; very large packs would need chunked loading.
 - There is no query timeout in the browser; the engine's limit on
   intermediate results still applies.
-- The site is read-only, like `beingdb serve`: to change the facts, edit them
+- The site is read-only: to change the facts, edit them
   in Git, compile, export and publish again.
 
 ## Developing BeingDB WASM
@@ -290,7 +290,7 @@ explorer/            the deployable query page (bundled by `npm run bundle`)
 tutorial/            interactive tutorial; ui.js and format.js are shared with the explorer
 prebuilt/            prebuilt release runtime (generated)
 data/                bundled REWIND dataset and its metadata (generated)
-fixtures/            shared REWIND queries + goldens from the native server
+fixtures/            shared REWIND queries + goldens from native BeingDB
 scripts/site.mjs     static sites: bundle, dev, build, serve, verify, deploy
 scripts/maintain.mjs maintainer: update-demo-data, update-runtime, check
 native/              Irmin Pack vs export parity test (needs Irmin Pack; separate dune root)
@@ -302,7 +302,7 @@ vendor/              symlink to ../beingdb/lib/runtime
 The tutorial and the tests use a bundled export of the
 [REWIND interviews](https://github.com/beingdb/beingdb-rewind-interviews)
 ([data/rewind.browser.json](data/rewind.browser.json)), with goldens recorded
-from the native server ([fixtures/rewind_golden.json](fixtures/rewind_golden.json))
+from native BeingDB ([fixtures/rewind_golden.json](fixtures/rewind_golden.json))
 and metadata ([data/rewind.browser.meta.json](data/rewind.browser.meta.json):
 checksum, `environmentFingerprint`, counts, provenance). Regenerate all three
 when the REWIND facts or BeingDB's pack format change:
@@ -314,10 +314,10 @@ npm run update-demo-data
 This works in a temporary directory and does not modify the facts or any
 existing pack store:
 
-1. builds native BeingDB in `../beingdb`;
+1. builds native BeingDB, and its `test/native_responses.exe`, in `../beingdb`;
 2. clones the REWIND facts and compiles them into a fresh pack;
 3. exports it with `beingdb export`;
-4. starts native `beingdb serve` on the pack and records the goldens
+4. runs `native_responses.exe` on the pack to record the goldens
    (`fixtures/make_golden.mjs`), which include its `environmentFingerprint`;
 5. installs the dataset, its metadata and the goldens together;
 6. validates: `dune build`; `dune test` (the built and prebuilt runtimes load
@@ -352,8 +352,7 @@ pack at `PACK` and native BeingDB's opam switch `SWITCH`:
 
 ```sh
 beingdb export --pack PACK -o data/rewind.browser.json
-beingdb serve --pack PACK --port 8091 &
-node fixtures/make_golden.mjs http://localhost:8091
+node fixtures/make_golden.mjs ../beingdb/_build/default/test/native_responses.exe PACK
 BEINGDB_PACK=PACK opam exec --switch=SWITCH -- dune test --root native   # Irmin Pack vs export parity
 ```
 

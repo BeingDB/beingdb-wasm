@@ -18,14 +18,12 @@
 //   BEINGDB_OPAM_SWITCH  opam switch with native BeingDB's dependencies (Irmin)
 //                        (default: the switch opam selects in ../beingdb)
 
-import { spawn, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { closeSync, cpSync, existsSync, mkdirSync, mkdtempSync, openSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
-import { createServer } from "node:net";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, dirname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { setTimeout as sleep } from "node:timers/promises";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 // Fixed by the committed symlinks vendor/beingdb_runtime and native/vendor/*.
@@ -258,36 +256,10 @@ function nativeSwitch() {
   return name;
 }
 
-async function freePort() {
-  const server = createServer();
-  await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
-  const { port } = server.address();
-  await new Promise((ok) => server.close(ok));
-  return port;
-}
-
-// Record goldens from a native `beingdb serve` on the pack, via fixtures/make_golden.mjs.
-// The server logs to a file: make_golden runs synchronously, so a pipe would fill and stall it.
-async function recordGoldens(beingdb, pack, out, work) {
-  const port = await freePort();
-  const base = `http://127.0.0.1:${port}`;
-  const logFile = join(work, "serve.log");
-  const fd = openSync(logFile, "w");
-  const server = spawn(beingdb, ["serve", "--pack", pack, "--port", String(port)], { stdio: ["ignore", fd, fd] });
-  closeSync(fd);
-  const log = () => readFileSync(logFile, "utf8").split("\n").slice(-20).join("\n");
-  let exited = false;
-  server.on("exit", () => (exited = true));
-  try {
-    for (let ready = false, end = Date.now() + 60000; !ready; await sleep(250)) {
-      if (exited) throw new Error(`beingdb serve exited:\n${log()}`);
-      if (Date.now() > end) throw new Error(`beingdb serve did not start on ${base}:\n${log()}`);
-      ready = await fetch(`${base}/predicates`).then((r) => r.ok, () => false);
-    }
-    run(process.execPath, [join(ROOT, "fixtures", "make_golden.mjs"), base, out], { what: "fixtures/make_golden.mjs" });
-  } finally {
-    server.kill("SIGTERM");
-  }
+// Record goldens from native BeingDB on the pack, via fixtures/make_golden.mjs.
+function recordGoldens(pack, out) {
+  const program = join(BEINGDB, "_build", "default", "test", "native_responses.exe");
+  run(process.execPath, [join(ROOT, "fixtures", "make_golden.mjs"), program, pack, out], { what: "fixtures/make_golden.mjs" });
 }
 
 function sourceProvenance(source, git_store) {
@@ -314,7 +286,7 @@ async function updateDemoData() {
   let installed = false;
   try {
     step(`Building native BeingDB in ../beingdb (opam switch ${switchName})`);
-    native(["dune", "build", "./bin/main.exe"], { cwd: BEINGDB, what: "building native BeingDB" });
+    native(["dune", "build", "./bin/main.exe", "./test/native_responses.exe"], { cwd: BEINGDB, what: "building native BeingDB" });
     const beingdb = join(BEINGDB, "_build", "default", "bin", "main.exe");
 
     let pack, provenance;
@@ -342,9 +314,9 @@ async function updateDemoData() {
     const data = join(work, "rewind.browser.json");
     run(beingdb, ["export", "--pack", pack, "-o", data], { what: "beingdb export" });
 
-    step("Recording goldens (and the environment fingerprint) from native beingdb serve");
+    step("Recording goldens (and the environment fingerprint) from native BeingDB");
     const golden = join(work, "rewind_golden.json");
-    await recordGoldens(beingdb, pack, golden, work);
+    recordGoldens(pack, golden);
 
     const text = readFileSync(data);
     const exported = JSON.parse(text);

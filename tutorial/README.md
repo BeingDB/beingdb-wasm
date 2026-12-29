@@ -214,7 +214,7 @@ that at whichever runtime is under test).
 The browser tutorial is shorter and is aimed at workshops (30 to 60 minutes).
 It keeps the native tutorial's concepts, order, examples and data caveat, and
 leaves out what only exists because of the command-line workflow: installing,
-`beingdb clone`/`compile`/`pull`, the REPL, query files and the HTTP server.
+`beingdb clone`/`compile`/`pull`, the REPL and query files.
 For those, and for the complete query language, see the native
 [tutorial](https://github.com/beingdb/beingdb/blob/main/docs/tutorial.md)
 and [query language reference](https://github.com/beingdb/beingdb/blob/main/docs/query-language.md).
