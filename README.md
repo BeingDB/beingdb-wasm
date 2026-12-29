@@ -16,6 +16,9 @@ queries in their browser.
 - **Nothing to install for your users**, and nothing beyond Node for you: no
   OCaml, no Docker.
 - **Private.** Queries run locally and never leave the page.
+- **Read-only by design.** Facts are checked and compiled by BeingDB, not in the
+  browser, so a site always shows exactly what was published. To change the
+  facts, edit them in Git and publish again.
 - **Small.** The runtime is 410 KB (140 KB gzipped). The REWIND example, with
   1,778 facts, is a 615 KB data file (200 KB gzipped).
 
@@ -223,8 +226,6 @@ Current Chrome and other Chromium browsers, Firefox and Safari. The release buil
   medium datasets; very large packs would need chunked loading.
 - There is no query timeout in the browser; the engine's limit on
   intermediate results still applies.
-- The site is read-only: to change the facts, edit them
-  in Git, compile, export and publish again.
 
 ## More
 
