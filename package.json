@@ -1,6 +1,6 @@
 {
   "name": "beingdb-wasm",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "private": true,
   "license": "MIT",
   "description": "Query BeingDB facts in the web browser: the BeingDB query engine compiled to WebAssembly, for static deployments",

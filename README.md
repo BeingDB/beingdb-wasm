@@ -188,7 +188,7 @@ archive with the runtime, the module and its types, which npm can install by
 URL. `package-lock.json` then pins its checksum.
 
 ```sh
-npm install https://github.com/beingdb/beingdb-wasm/releases/download/v0.6.0/beingdb-wasm-0.6.0.tgz
+npm install https://github.com/beingdb/beingdb-wasm/releases/download/v0.6.1/beingdb-wasm-0.6.1.tgz
 ```
 
 In Node, `import { createBeingDB } from "beingdb-wasm"`. For a web page, copy

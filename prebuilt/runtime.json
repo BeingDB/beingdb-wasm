@@ -3,8 +3,8 @@
   "sources": "sha256:a17d1762e512a9d6017c9ad620f2392ae2b75dc4e94bf434f82bb30f1adb1ec1",
   "beingdb": {
     "repository": "https://github.com/beingdb/beingdb.git",
-    "version": "0.6.0",
-    "commit": "78ce8324943d32b8d5abe652764146161e65bd5b",
+    "version": "0.6.1",
+    "commit": "d52ddbf6a1d9422d8e14360aae9dd7ef2dadb928",
     "dirty": false
   },
   "toolchain": {
@@ -17,6 +17,6 @@
     "main.bc.wasm.assets/code-c80218e5012e14fd4c50.wasm": "sha256:2eced3d1153a0a31f06dae8af4810249c9b43d4fba902c27cbf9c9e8ce789661",
     "beingdb.js": "sha256:a6b746c5a3608023b925cff377d72ef477857c6f3c52806039e1b29d539d53db",
     "beingdb.d.ts": "sha256:fda940abceee7903365fae512ed4b44d242495a45292e1b0104d3b16ac2d2eb1",
-    "version.js": "sha256:5848a06f346454ca376a2f782c06d3cd0978b225a5c32c37217b93e81b712464"
+    "version.js": "sha256:1a4a0377fb3eb4862c18cceed8266d9d1b95f06e86b7506353a0652c32fdde88"
   }
 }
