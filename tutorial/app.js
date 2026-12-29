@@ -2,13 +2,14 @@
 // export, then renders lessons from lessons/*.json. All query behaviour
 // (parsing, validation, execution, diagnostics, plans) comes from BeingDB;
 // this file and ui.js only display it.
+import { createBeingDB } from "../web/beingdb.js";
+
 (() => {
   const { h, rich, fill, ACTIONS, call, renderResponse, makeEditor, describeCard, predicateBrowser } = window.BeingDBUI;
-  const F = window.TutorialFormat;
   const DATA_URL = "../web/rewind.browser.json";
   const DONE_KEY = "beingdb-tutorial-done";
 
-  const state = { BeingDB: null, summary: null, predicates: [], lessons: [], index: 0 };
+  const state = { beingdb: null, predicates: [], lessons: [], index: 0 };
   const $ = (sel) => document.querySelector(sel);
 
   function blocks(list = []) {
@@ -32,8 +33,8 @@
     const action = step.action || "execute";
     const editor = makeEditor(step.query);
     const out = h("div.output", { "aria-live": "polite" });
-    const run = (a) => {
-      renderResponse(out, call(state.BeingDB, a, editor.get()), editor);
+    const run = async (a) => {
+      renderResponse(out, await call(state.beingdb, a, editor.get()), editor);
       markDone(lessonId);
     };
     editor.el.addEventListener("keydown", (e) => {
@@ -159,16 +160,14 @@
     return res.json();
   }
 
-  window.onBeingDBReady = async (BeingDB) => {
+  async function start() {
     try {
-      state.BeingDB = BeingDB;
+      state.beingdb = await createBeingDB();
       $("#status").textContent = "Loading REWIND data…";
       const [order, data] = await Promise.all([getJson("lessons/index.json"), fetch(DATA_URL).then((r) => (r.ok ? r.text() : Promise.reject(new Error(`${DATA_URL}: HTTP ${r.status}`))))]);
       state.lessons = await Promise.all(order.map(async (id) => ({ id, ...(await getJson(`lessons/${id}.json`)) })));
-      const summary = F.parse(BeingDB.load(data));
-      if (summary.error) throw new Error(summary.error.message);
-      state.summary = summary;
-      state.predicates = F.parse(BeingDB.predicates()).predicates || [];
+      const summary = await state.beingdb.load(data);
+      state.predicates = (await state.beingdb.predicates()).predicates;
       $("#status").textContent = `REWIND · ${summary.predicates} predicates · ${summary.facts.toLocaleString()} facts · running in your browser`;
       $("#vocab-button").disabled = false;
       $("#vocab-button").addEventListener("click", openVocabulary);
@@ -177,9 +176,7 @@
     } catch (e) {
       fail(String(e && e.message ? e.message : e));
     }
-  };
+  }
 
-  window.addEventListener("error", (e) => {
-    if (!state.BeingDB) fail(`Could not start the BeingDB WebAssembly runtime: ${e.message}`);
-  });
+  start();
 })();

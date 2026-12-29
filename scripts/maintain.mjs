@@ -7,7 +7,10 @@
 //       fixtures/rewind_golden.json together from the REWIND facts, then validate.
 //       Needs native BeingDB (../beingdb) and an opam switch with its dependencies.
 //   node scripts/maintain.mjs update-runtime [--allow-dirty] [--allow-untagged]
-//       Rebuild the release WASM runtime and refresh prebuilt/ (used by `npm run dev`).
+//       Rebuild the release WASM runtime and refresh prebuilt/.
+//   node scripts/maintain.mjs update-module
+//       Refresh prebuilt/'s JavaScript module after editing js/ or the version in package.json
+//       (update-runtime does this too).
 //   node scripts/maintain.mjs check
 //       Check prebuilt/ and the bundled dataset against their metadata (part of `npm test`).
 //
@@ -109,6 +112,50 @@ function runtimeSources() {
   return `sha256:${sha256(lines.join("\n"))}`;
 }
 
+// ---- the JavaScript module ------------------------------------------------------
+
+const MODULE = join(ROOT, "js");
+const MODULE_FILES = ["beingdb.js", "beingdb.d.ts", "version.js"];
+
+function versionModule(beingdb) {
+  const constant = (file, pattern) => {
+    const value = readFileSync(join(ROOT, file), "utf8").match(pattern)?.[1];
+    if (value === undefined) fail(`could not read ${pattern} from ${file}`);
+    return value;
+  };
+  const version = {
+    beingdbWasm: readJson(join(ROOT, "package.json")).version,
+    beingdb: beingdb.version,
+    beingdbCommit: beingdb.commit,
+    language: constant("vendor/beingdb_runtime/query_environment.ml", /^let language_version = "(.+)"/m),
+    exportFormat: constant("src/export_reader.ml", /^let format = "(.+)"/m),
+    exportFormatVersion: Number(constant("src/export_reader.ml", /^let format_version = (\d+)/m)),
+  };
+  return `// Written by \`npm run update-module\`; checked by \`npm test\`.\nexport const version = ${JSON.stringify(version, null, 2)};\n`;
+}
+
+function updateModule() {
+  const manifest = readJson(RUNTIME_MANIFEST);
+  writeFileSync(join(MODULE, "version.js"), versionModule(manifest.beingdb));
+  for (const f of MODULE_FILES) {
+    cpSync(join(MODULE, f), join(PREBUILT, f));
+    manifest.files[f] = `sha256:${sha256(readFileSync(join(PREBUILT, f)))}`;
+  }
+  writeJson(RUNTIME_MANIFEST, manifest);
+  console.log(`prebuilt/: ${MODULE_FILES.join(", ")} (beingdb-wasm ${readJson(join(ROOT, "package.json")).version}, BeingDB ${manifest.beingdb.version})`);
+}
+
+function checkModule(manifest) {
+  const refresh = "run `npm run update-module`";
+  const problems = MODULE_FILES.filter((f) => !existsSync(join(PREBUILT, f)) || !readFileSync(join(MODULE, f)).equals(readFileSync(join(PREBUILT, f)))).map(
+    (f) => `prebuilt/${f} differs from js/${f}; ${refresh}`,
+  );
+  const declared = readFileSync(join(MODULE, "version.js"), "utf8");
+  for (const v of [readJson(join(ROOT, "package.json")).version, manifest.beingdb.commit])
+    if (!declared.includes(`"${v}"`)) problems.push(`js/version.js does not mention ${v}; ${refresh}`);
+  return problems;
+}
+
 function workflowBeingdbRef() {
   return readFileSync(WORKFLOW, "utf8").match(/^\s*BEINGDB_REF:\s*([0-9a-f]{40})\s*$/m)?.[1] ?? null;
 }
@@ -118,6 +165,7 @@ function checkPrebuilt() {
   const refresh = "run `npm run update-runtime` and commit prebuilt/";
   if (!existsSync(RUNTIME_MANIFEST)) return [`prebuilt/runtime.json is missing; ${refresh}`];
   const manifest = readJson(RUNTIME_MANIFEST);
+  problems.push(...checkModule(manifest));
   const listed = Object.keys(manifest.files);
   const present = walk(PREBUILT)
     .map((f) => posix(relative(PREBUILT, f)))
@@ -215,7 +263,7 @@ function updateRuntime() {
     return r.status === 0 ? r.stdout.trim() : null;
   };
   writeJson(RUNTIME_MANIFEST, {
-    description: "Prebuilt release BeingDB WASM runtime used by `npm run dev`. Written by `npm run update-runtime`; checked by `npm test`.",
+    description: "Prebuilt release BeingDB WASM runtime and its JavaScript module. Written by `npm run update-runtime`; checked by `npm test`.",
     sources: runtimeSources(),
     beingdb: { repository: "https://github.com/beingdb/beingdb.git", version: beingdbVersion, commit, dirty },
     toolchain: {
@@ -225,6 +273,7 @@ function updateRuntime() {
     },
     files: Object.fromEntries(files.map((f) => [f, `sha256:${sha256(readFileSync(join(PREBUILT, f)))}`])),
   });
+  updateModule();
   console.log(`prebuilt/: ${files.map((f) => `${f} (${(statSync(join(PREBUILT, f)).size / 1024).toFixed(0)} KB)`).join(", ")}`);
   const ref = workflowBeingdbRef();
   if (ref && ref !== commit)
@@ -390,7 +439,7 @@ function check() {
   }
 }
 
-const commands = { "update-demo-data": updateDemoData, "update-runtime": updateRuntime, check };
+const commands = { "update-demo-data": updateDemoData, "update-runtime": updateRuntime, "update-module": updateModule, check };
 const command = commands[process.argv[2]];
 if (!command) fail(`usage: node scripts/maintain.mjs <${Object.keys(commands).join("|")}> [options]`);
 await command();

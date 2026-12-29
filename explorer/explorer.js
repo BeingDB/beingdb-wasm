@@ -4,11 +4,12 @@
 // "description", "examples": [{"title", "query"}]}), or from ?data=URL, which
 // takes precedence. All query behaviour comes from BeingDB; this file and
 // ui.js only display it.
+import { createBeingDB } from "./runtime/beingdb.js";
+
 (() => {
   const { h, rich, fill, ACTIONS, call, renderResponse, makeEditor, predicateBrowser } = window.BeingDBUI;
-  const F = window.TutorialFormat;
   const $ = (sel) => document.querySelector(sel);
-  const state = { BeingDB: null, predicates: [] };
+  const state = { beingdb: null, predicates: [] };
 
   async function loadConfig() {
     const res = await fetch("beingdb.json").catch(() => null);
@@ -44,7 +45,7 @@
   function render(config, examples) {
     const editor = makeEditor(examples[0] ? examples[0].query : defaultQuery());
     const out = h("div.output", { "aria-live": "polite" });
-    const run = (a) => renderResponse(out, call(state.BeingDB, a, editor.get()), editor);
+    const run = async (a) => renderResponse(out, await call(state.beingdb, a, editor.get()), editor);
     editor.el.addEventListener("keydown", (e) => {
       if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
         e.preventDefault();
@@ -101,9 +102,9 @@
     );
   }
 
-  window.onBeingDBReady = async (BeingDB) => {
+  async function start() {
     try {
-      state.BeingDB = BeingDB;
+      state.beingdb = await createBeingDB();
       const config = await loadConfig();
       const override = new URLSearchParams(location.search).get("data");
       const spec = override || config.data;
@@ -117,9 +118,10 @@
       $("#status").textContent = `Loading ${url.pathname.split("/").pop() || url.href}…`;
       const res = await fetch(url);
       if (!res.ok) throw new Error(`${url.href}: HTTP ${res.status}`);
-      const summary = F.parse(BeingDB.load(await res.text()));
-      if (summary.error) throw new Error(`${url.href}: ${summary.error.message}`);
-      state.predicates = F.parse(BeingDB.predicates()).predicates || [];
+      const summary = await state.beingdb.load(await res.text()).catch((e) => {
+        throw new Error(`${url.href}: ${e.message}`);
+      });
+      state.predicates = (await state.beingdb.predicates()).predicates;
       $("#status").textContent = `${summary.predicates} predicates · ${summary.facts.toLocaleString()} facts · running in your browser`;
       $("#vocab-button").disabled = false;
       $("#vocab-button").addEventListener("click", openVocabulary);
@@ -128,9 +130,7 @@
     } catch (e) {
       fail(String(e && e.message ? e.message : e));
     }
-  };
+  }
 
-  window.addEventListener("error", (e) => {
-    if (!state.BeingDB) fail(`Could not start the BeingDB WebAssembly runtime: ${e.message}`);
-  });
+  start();
 })();

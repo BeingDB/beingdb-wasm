@@ -1,0 +1,83 @@
+# Publish the prebuilt runtime and its JavaScript module as a GitHub Release.
+#
+#   git tag v0.6.0 && git push origin v0.6.0    test, pack and publish
+#   Actions > Release > Run workflow            test and pack only (archive as a run artifact)
+#
+# The tag must match "version" in package.json. The archive is an npm package, so
+# a project can depend on its URL and package-lock.json pins its checksum. It
+# contains prebuilt/ as committed: pages.yml checks on every pull request that it
+# matches its sources, so no OCaml is needed here.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pack:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Check the tag
+        if: github.ref_type == 'tag'
+        run: |
+          version=$(jq -r .version package.json)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match version $version in package.json"
+            exit 1
+          fi
+
+      - name: Test the prebuilt runtime
+        run: npm run test:prebuilt
+
+      - name: Pack
+        run: |
+          mkdir out
+          npm pack --pack-destination out
+          (cd out && sha256sum *.tgz > SHA256SUMS && cat SHA256SUMS)
+
+      - name: Test the archive in an empty project
+        run: |
+          mkdir "$RUNNER_TEMP/consumer" && cd "$RUNNER_TEMP/consumer"
+          npm init -y > /dev/null
+          npm install "$GITHUB_WORKSPACE"/out/*.tgz
+          cat > check.mjs <<'EOF'
+          import { readFileSync } from "node:fs";
+          import { createBeingDB } from "beingdb-wasm";
+          const beingdb = await createBeingDB();
+          await beingdb.load(readFileSync(process.argv[2], "utf8"));
+          const { status, response } = await beingdb.query("find count(W)\nwhere\n  created_by(W, kevin_atherton)");
+          if (status !== "ok" || response.total !== 1) throw new Error(JSON.stringify(response));
+          console.log(beingdb.version);
+          EOF
+          node check.mjs "$GITHUB_WORKSPACE/data/rewind.browser.json"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: out/
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: pack
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: package
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" *.tgz SHA256SUMS --repo "$GITHUB_REPOSITORY" --title "BeingDB WASM $GITHUB_REF_NAME" --generate-notes --verify-tag

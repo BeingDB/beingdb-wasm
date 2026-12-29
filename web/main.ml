@@ -33,8 +33,8 @@ let () =
         ("diagnose", Js.Unsafe.inject (Js.wrap_callback diagnose));
         ("validate", Js.Unsafe.inject (Js.wrap_callback validate));
         ("explain", Js.Unsafe.inject (Js.wrap_callback explain));
-        ("resolve", Js.Unsafe.inject (Js.wrap_callback resolve));
-        ("about", Js.Unsafe.inject (Js.wrap_callback about));
+        ("resolve", Js.Unsafe.inject (Js.Unsafe.callback_with_arity 2 resolve));
+        ("about", Js.Unsafe.inject (Js.Unsafe.callback_with_arity 2 about));
       |]
   in
   Js.Unsafe.set Js.Unsafe.global "BeingDB" api;

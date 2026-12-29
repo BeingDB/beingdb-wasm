@@ -8,7 +8,7 @@ Technical notes on how BeingDB WASM works and is tested. See the
 ```
 BeingDB.load(text)   JSON text  -> Export_reader (OCaml, in WASM) -> in-memory tree
 BeingDB.query(dsl)   Dsl_parser -> Dsl_lower -> Query_engine.Make(Pack_layout.Make(Export_reader))
-                     -> Core_query.apply -> JSON
+                     -> Core_query.apply -> JSON string -> js/beingdb.js -> { status, response, ms }
 ```
 
 Everything after `Export_reader` is unchanged BeingDB code from the local
@@ -16,13 +16,23 @@ Everything after `Export_reader` is unchanged BeingDB code from the local
 manifest reading, `_all` scans and equality/range index lookups; the planner and
 evaluator are `Query_engine`. JavaScript only fetches text and calls the API.
 
+`js/beingdb.js` is the public JavaScript API. It starts the generated loader
+(`main.bc.wasm.js`), which announces itself through a global callback, takes the
+raw `BeingDB` object from it, and restores the globals. The raw methods return
+JSON strings; the module parses them, adds a `status`, and turns failures to
+start or load into `BeingDBError`. In a browser, a `.wasm` that is missing or
+unsupported only surfaces as an unhandled rejection, so the module listens for
+one while starting. In Node, it runs the loader as a CommonJS script whose
+`require.main` is the loader itself, because that is where the loader looks for
+its `.wasm`.
+
 `src/`:
 
 - `session.ml` - `Session.Make (Store : Runtime_store.S)`: query and predicate
-  introspection, shaped like the native server's `POST /query` (dsl, actions
-  execute, diagnose, validate and explain) and `GET /predicates?detailed=true` (predicates use BeingDB's own
+  introspection, with the response shapes of BeingDB's `Controller`
+  (predicates use BeingDB's own
   `Query_environment.to_json`, so declared descriptions, roles and semantic
-  types are included). Execution mirrors the server's `max_results` handling
+  types are included). Execution mirrors the `Controller`'s `max_results` handling
   (default 1000, overridable with `?max_results` for tests): the full projected
   result gives `total`, offset/limit and the cap select the page and `hasMore`,
   and `truncated` plus a `results_truncated` warning mark a page the cap cut.
@@ -95,16 +105,19 @@ diagnose and plan queries together (22 each).
   `Session` over Irmin Pack and over the export both equal the native goldens
   for predicates, every query and every diagnose, validate and explain
   response (compared exactly).
-- `web/rewind.cjs` (WASM in Node) and `web/parity.html` (WASM in a browser):
-  load the export, compare `predicates()`, every query and (`rewind.cjs`) every
+- `web/rewind.mjs` (WASM in Node) and `web/parity.html` (WASM in a browser):
+  load the export, compare `predicates()`, every query and (`rewind.mjs`) every
   `diagnose()`, `validate()` and `explain()` response with the goldens.
-  `rewind.cjs` also checks the export's sha256, the loaded fingerprint and the
+  `rewind.mjs` also checks the export's sha256, the loaded fingerprint and the
   predicate and fact counts against `data/rewind.browser.meta.json`.
-- `web/tutorial.cjs` (WASM in Node): runs every step of the browser tutorial
+- `web/tutorial.mjs` (WASM in Node): runs every step of the browser tutorial
   against its `expect` block, plus malformed-input checks (see
   [tutorial/README.md](../tutorial/README.md)).
-- `rewind.cjs` and `tutorial.cjs` run twice: against the fresh build and
-  against the committed prebuilt runtime in `prebuilt/` (`npm run dev`).
+- `web/api.mjs` (WASM in Node): the JavaScript module's own behaviour:
+  statuses, error codes, optional arguments, separate instances and versions.
+- The three `.mjs` tests go through the JavaScript module and run twice:
+  against the fresh build and against the committed runtime in `prebuilt/`
+  (`npm run test:prebuilt` runs only the latter, without OCaml).
   `scripts/maintain.mjs check` (in `npm test`) checks `prebuilt/` against
   `prebuilt/runtime.json`, including a hash of the runtime sources.
 
@@ -112,8 +125,9 @@ diagnose and plan queries together (22 each).
 
 | artefact | written by | checked by |
 |---|---|---|
-| `data/rewind.browser.json`, `data/rewind.browser.meta.json`, `fixtures/rewind_golden.json` | `npm run update-demo-data` (together) | `web/rewind.cjs`, `native/test_parity.ml`, `scripts/maintain.mjs check` |
-| `prebuilt/` (release runtime + `runtime.json`) | `npm run update-runtime` | `web/rewind.cjs`, `web/tutorial.cjs` (prebuilt runs), `scripts/maintain.mjs check` |
+| `data/rewind.browser.json`, `data/rewind.browser.meta.json`, `fixtures/rewind_golden.json` | `npm run update-demo-data` (together) | `web/rewind.mjs`, `native/test_parity.ml`, `scripts/maintain.mjs check` |
+| `prebuilt/` (release runtime, JavaScript module, `runtime.json`) | `npm run update-runtime` | `web/*.mjs` (prebuilt runs), `scripts/maintain.mjs check` |
+| `js/version.js`, and the module's copies in `prebuilt/` | `npm run update-module` (also part of `update-runtime`) | `scripts/maintain.mjs check` |
 
 Rows are compared as a sorted multiset (row order is unspecified); everything
 else (variables, count, total, hasMore, truncated, typed values, warnings, errors,
@@ -131,7 +145,7 @@ fingerprint) is exact.
 | WASM, release (single module) | 304 KB (106 KB gzip) + 16 KB JS loader |
 | WASM, dev (per library) | ~1.5 MB total |
 | `load` (parse + build env) | 30-80 ms (Chromium, Chrome, Safari, Node); Firefox 83-377 ms |
-| Queries | 0.1-12 ms each; native server 3-9 ms for the same queries |
+| Queries | 0.1-12 ms each |
 
 These were measured on the archive as of 2026-09-24. The current export
 (beingdb-rewind-interviews a561d79, after duplicate atoms and predicates were

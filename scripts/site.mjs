@@ -93,8 +93,11 @@ const REDIRECT = `<!doctype html>
 </html>
 `;
 
-// dist/site/ from a tutorial directory, a directory holding the WASM runtime
-// (main.bc.wasm.js and main.bc.wasm.assets/) and the REWIND dataset.
+// What a page needs from prebuilt/ or the dune build: the JavaScript module and the WASM runtime.
+const isRuntimeFile = (p) => /^(beingdb\.js|version\.js|main\.bc\.wasm\.js|main\.bc\.wasm\.assets\/[^/]+\.wasm)$/.test(p);
+
+// dist/site/ from a tutorial directory, a directory holding the runtime
+// (see isRuntimeFile) and the REWIND dataset.
 function assemble({ tutorial, runtime, data }) {
   rmSync(DIST, { recursive: true, force: true });
   const copy = (from, to) => {
@@ -108,7 +111,7 @@ function assemble({ tutorial, runtime, data }) {
       .forEach((f) => copy(f, join(DIST, to, relative(dir, f))));
 
   pick(tutorial, "tutorial", (p) => /^(index\.html|[^/]+\.js|[^/]+\.css|lessons\/[^/]+\.json)$/.test(p));
-  pick(runtime, "web", (p) => p === "main.bc.wasm.js" || /^main\.bc\.wasm\.assets\/[^/]+\.wasm$/.test(p));
+  pick(runtime, "web", isRuntimeFile);
   copy(data, join(DIST, "web", "rewind.browser.json"));
   writeExplorer(join(DIST, "explorer"), runtime, JSON.parse(readFileSync(join(ROOT, "explorer", "beingdb.json"), "utf8")));
   writeFileSync(join(DIST, "index.html"), REDIRECT);
@@ -126,20 +129,20 @@ function writeExplorer(out, runtime, config) {
   for (const f of ["ui.js", "format.js", "style.css"]) copy(join(ROOT, "tutorial", f), join(out, f));
   for (const f of walk(runtime)) {
     const p = posix(relative(runtime, f));
-    if (p === "main.bc.wasm.js" || /^main\.bc\.wasm\.assets\/[^/]+\.wasm$/.test(p)) copy(f, join(out, "runtime", p));
+    if (isRuntimeFile(p)) copy(f, join(out, "runtime", p));
   }
   writeFileSync(join(out, "beingdb.json"), JSON.stringify(config, null, 2) + "\n");
 }
 
-// Load an export with a runtime in Node; returns its load summary.
-function checkData(runtime, data) {
-  const r = spawnSync(process.execPath, [join(ROOT, "scripts", "check-data.cjs"), join(runtime, "main.bc.wasm.js"), data], { encoding: "utf8" });
-  if (r.status !== 0) fail(`${data} does not load in the BeingDB WASM runtime: ${(r.stderr || r.stdout).trim()}`);
-  return JSON.parse(r.stdout);
+// Load an export with the prebuilt runtime; returns its load summary.
+async function checkData(data) {
+  const { createBeingDB } = await import("../prebuilt/beingdb.js");
+  const beingdb = await createBeingDB();
+  return beingdb.load(readFileSync(data, "utf8")).catch((e) => fail(`${data} does not load in the BeingDB WASM runtime: ${e.message}`));
 }
 
 // A deployable explorer for one `beingdb export` file, from the committed prebuilt runtime.
-function bundle() {
+async function bundle() {
   // `npm run` changes into the repository; resolve paths against where it was invoked.
   const here = (p) => p && resolve(process.env.INIT_CWD || process.cwd(), p);
   const data = here(option("--data"));
@@ -153,7 +156,7 @@ function bundle() {
     fail(`--out ${out} exists and is not a previous bundle; choose an empty or new directory`);
   if (!existsSync(join(PREBUILT, "main.bc.wasm.js"))) fail("prebuilt/main.bc.wasm.js is missing");
 
-  const summary = checkData(PREBUILT, data);
+  const summary = await checkData(data);
   const config = configFile ? JSON.parse(readFileSync(configFile, "utf8")) : {};
   const name = basename(data);
   config.title = option("--title", config.title || name.replace(/(\.browser)?\.json$/, ""));
@@ -249,6 +252,8 @@ function staticChecks() {
     "tutorial/ui.js",
     "tutorial/style.css",
     "tutorial/lessons/index.json",
+    "web/beingdb.js",
+    "web/version.js",
     "web/main.bc.wasm.js",
     "web/rewind.browser.json",
     "explorer/index.html",
@@ -257,6 +262,8 @@ function staticChecks() {
     "explorer/format.js",
     "explorer/style.css",
     "explorer/beingdb.json",
+    "explorer/runtime/beingdb.js",
+    "explorer/runtime/version.js",
     "explorer/runtime/main.bc.wasm.js",
   ];
   for (const f of required) if (!existsSync(join(DIST, f))) fail(`dist/site/${f} is missing`);
@@ -369,13 +376,20 @@ async function browserChecks(siteUrl, expectedFingerprint) {
     if (new URL(page).pathname !== `${base.pathname}tutorial/`) throw new Error(`the site root did not open the tutorial (at ${page})`);
     const lessons = await evaluate("document.querySelectorAll('#nav a').length");
     if (!lessons) throw new Error("no lessons loaded");
-    // Run the first lesson's query through the UI, then a join through the runtime API.
+    // Run the first lesson's query through the UI, then a join in a second runtime, as another page would use the module.
     await evaluate("document.querySelector('section.step button.primary').click()");
     const summary = await waitFor("document.querySelector('.output .summary')?.textContent", "the first query result");
     if (!/^10 rows/.test(summary)) throw new Error(`first query returned "${summary}"`);
-    const join = await evaluate(`JSON.parse(BeingDB.query("find Work, Medium\\nwhere\\n  created_by(Work, kevin_atherton)\\n  uses_medium(Work, Medium)")).total`);
+    const own = await evaluate(`(async () => {
+      const { createBeingDB } = await import(new URL("../web/beingdb.js", location.href));
+      const beingdb = await createBeingDB();
+      const { environmentFingerprint } = await beingdb.load(await (await fetch("../web/rewind.browser.json")).text());
+      const { response } = await beingdb.query("find Work, Medium\\nwhere\\n  created_by(Work, kevin_atherton)\\n  uses_medium(Work, Medium)");
+      return { environmentFingerprint, join: response.total, leaked: window.BeingDB !== undefined };
+    })()`);
+    const { join, environmentFingerprint: fingerprint } = own ?? {};
     if (join !== 6) throw new Error(`join query returned ${join} rows, expected 6`);
-    const fingerprint = await evaluate("JSON.parse(BeingDB.predicates()).environmentFingerprint");
+    if (own.leaked) throw new Error("the module left its global behind");
     if (expectedFingerprint && fingerprint !== expectedFingerprint)
       throw new Error(`the browser loaded data with fingerprint ${fingerprint}, but data/rewind.browser.meta.json has ${expectedFingerprint}`);
 
@@ -399,6 +413,18 @@ async function browserChecks(siteUrl, expectedFingerprint) {
     for (const r of wasm) if (!/^application\/wasm/.test(r.mimeType)) problems.push(`${r.url} served as ${r.mimeType}, not application/wasm`);
     if (![...responses.keys()].some((u) => u.endsWith("/web/rewind.browser.json"))) problems.push("REWIND data was not loaded");
     if (problems.length) throw new Error(`\n  ${problems.join("\n  ")}`);
+
+    // Deliberate failures, so after the checks above: a missing runtime and an undownloadable .wasm are reported, not left hanging.
+    await chrome.send("Network.setBlockedURLs", { urls: ["*.wasm"] });
+    const failures = await evaluate(`(async () => {
+      const { createBeingDB } = await import(new URL("runtime/beingdb.js", location.href));
+      const outcome = (options) => Promise.race([
+        createBeingDB(options).then(() => "started", (e) => e.code),
+        new Promise((ok) => setTimeout(ok, 5000, "hung")),
+      ]);
+      return [await outcome({ runtime: "no-such-runtime/" }), await outcome()].join();
+    })()`);
+    if (failures !== "runtime_failed,runtime_failed") throw new Error(`failed starts gave "${failures}"`);
     console.log(`browser checks passed at ${base.href}`);
     console.log(`  ${status}`);
     console.log(`  ${lessons} lessons; first query: ${summary}; join: ${join} rows; explorer: ${explorer}`);
