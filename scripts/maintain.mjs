@@ -411,7 +411,7 @@ async function updateDemoData() {
       console.log(`  (was        ${previous.environmentFingerprint})`);
       console.log(
         "\nThe environment fingerprint changed. Artefacts outside this repository that pin it must be\n" +
-          "regenerated separately, e.g. the beingdb-webllm eval question sets (eval/questions*.json).",
+          "regenerated separately, e.g. the beingdb-chatbot eval question sets (eval/questions*.json).",
       );
     } else if (previous && previous.sha256 === meta.sha256) console.log("  (unchanged)");
     console.log("Review with `git diff --stat`, then commit data/ and fixtures/.");

@@ -21,7 +21,7 @@ queries in their browser.
 
 ## Try it
 
-- **[REWIND interviews](https://beingdb.github.io/beingdb-rewind-interviews/)**:
+- **[REWIND interviews](https://beingdb.github.io/beingdb-rewind-interviews/explorer/)**:
   facts from artists' interviews, published with BeingDB WASM on GitHub
   Pages. It is the example to copy (see
   [Publish on GitHub Pages](#publish-on-github-pages)).
@@ -103,20 +103,22 @@ another site must be served with CORS (GitHub Pages and
 
 ### Publish on GitHub Pages
 
-If your facts live in a GitHub repository, bundle into its `docs/` folder
-and commit it:
+If your facts live in a GitHub repository, the easiest way is
+[beingdb-chatbot](https://github.com/beingdb/beingdb-chatbot#make-your-own-chatbot)'s
+publishing workflow: it compiles the facts and publishes a chatbot, with this
+explorer beside it, on every push. The
+[REWIND interviews](https://github.com/beingdb/beingdb-rewind-interviews)
+repository works this way.
+
+To publish only the explorer, bundle into the repository's `docs/` folder and
+commit it:
 
 ```sh
-npm run bundle -- --data ../facts.browser.json --config ../my-facts/site/beingdb.json --out ../my-facts/docs
+npm run bundle -- --data ../facts.browser.json --config ../my-facts/explorer.json --out ../my-facts/docs
 ```
 
 Then set Settings > Pages > Source: "Deploy from a branch", `main`, `/docs`.
-Every push then publishes, with no workflow to maintain. Re-export and
-re-bundle whenever the facts change. The
-[REWIND interviews](https://github.com/beingdb/beingdb-rewind-interviews)
-repository works this way; its `npm run build-site`
-([scripts/build-site.mjs](https://github.com/beingdb/beingdb-rewind-interviews/blob/main/scripts/build-site.mjs))
-compiles, exports and bundles in one step.
+Re-export and re-bundle whenever the facts change.
 
 ### Versions
 
@@ -404,7 +406,7 @@ This repository's own switch does not need Irmin.
 metadata and the goldens do not agree. Artefacts in other repositories that
 pin the fingerprint are not updated by this command; when it reports a
 changed fingerprint, regenerate them separately, for example the
-[beingdb-webllm](https://github.com/beingdb/beingdb-webllm) evaluation
+[beingdb-chatbot](https://github.com/beingdb/beingdb-chatbot) evaluation
 question sets (`eval/questions*.json`).
 
 The command wraps these steps, which can help with debugging. With a compiled
