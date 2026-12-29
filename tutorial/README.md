@@ -32,7 +32,7 @@ its lessons and data.
 | Command | What it does |
 |---|---|
 | `npm run dev` | Assemble `dist/site/` from `tutorial/`, the committed prebuilt runtime (`prebuilt/`) and the bundled dataset, and serve it at `http://localhost:8000/beingdb-wasm/` |
-| `npm run tutorial` | Build the runtime from source (needs the OCaml setup in the main [README](../README.md#build-from-source)), then serve `dist/site/` |
+| `npm run tutorial` | Build the runtime from source (needs the OCaml setup in [docs/development.md](../docs/development.md#build-from-source)), then serve `dist/site/` |
 | `npm test` | `dune test`: WASM parity, lesson checks (built and prebuilt runtime), native unit tests; then the bundle check |
 | `npm run build:tutorial` | Release build (one WASM module, which Safari requires), then assemble `dist/site/` |
 | `npm run verify:tutorial` | Check `dist/site/` in headless Chrome under `/beingdb-wasm/` (see below) |
@@ -131,7 +131,7 @@ npm run update-demo-data
 
 regenerates the dataset, its metadata and the goldens together from the
 REWIND facts and runs every test (see the main README,
-[The bundled REWIND dataset](../README.md#the-bundled-rewind-dataset)).
+[The bundled REWIND dataset](../docs/development.md#the-bundled-rewind-dataset)).
 The tutorial test fails on any lesson whose `expect` block no longer matches
 the data; fix those lessons (and keep `beingdb/docs/tutorial.md` in step).
 
