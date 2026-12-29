@@ -11,6 +11,8 @@
   format.js
   style.css
   (glob_files lessons/*.json)
+  ../web/beingdb.js
+  ../web/version.js
   ../web/main.bc.wasm.js
   ../web/rewind.browser.json)
  (action (progn)))

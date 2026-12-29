@@ -54,7 +54,7 @@ let validate text = (dataset ()).validate text
 let explain text = (dataset ()).explain text
 
 (* [candidates]/[limit]: [None] for the default; out of range gives
-   [invalid_parameter], as on the native server. *)
+   [invalid_parameter], as in native BeingDB. *)
 let resolve ?candidates text = (dataset ()).resolve candidates text
 let about ?limit value = (dataset ()).about limit value
 

@@ -34,16 +34,9 @@
     explain: { method: "explain", label: "Explain" },
   };
 
-  function call(BeingDB, action, text) {
-    const t = performance.now();
-    let raw;
-    try {
-      raw = BeingDB[ACTIONS[action].method](text);
-    } catch (e) {
-      raw = JSON.stringify({ error: { code: "runtime_exception", message: String(e && e.message ? e.message : e) } });
-    }
-    const json = F.parse(raw);
-    return { json, view: F.classify(json, action), ms: performance.now() - t };
+  async function call(beingdb, action, text) {
+    const { response, ms } = await beingdb[ACTIONS[action].method](text);
+    return { json: response, view: F.classify(response, action), ms };
   }
 
   // ---- Rendering responses -------------------------------------------------

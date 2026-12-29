@@ -1,11 +1,23 @@
 {
   "name": "beingdb-wasm",
+  "version": "0.6.0",
   "private": true,
   "license": "MIT",
   "description": "Query BeingDB facts in the web browser: the BeingDB query engine compiled to WebAssembly, for static deployments",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.7"
   },
+  "exports": {
+    ".": {
+      "types": "./prebuilt/beingdb.d.ts",
+      "default": "./prebuilt/beingdb.js"
+    },
+    "./prebuilt/*": "./prebuilt/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "prebuilt"
+  ],
   "scripts": {
     "bundle": "node scripts/site.mjs bundle",
     "preview": "node scripts/site.mjs serve --dir",
@@ -14,8 +26,10 @@
     "build:tutorial": "node scripts/site.mjs build",
     "verify:tutorial": "node scripts/site.mjs verify",
     "test": "node scripts/site.mjs test",
+    "test:prebuilt": "node web/api.mjs prebuilt && node web/rewind.mjs prebuilt && node web/tutorial.mjs prebuilt && node scripts/maintain.mjs check",
     "deploy": "node scripts/site.mjs deploy",
     "update-demo-data": "node scripts/maintain.mjs update-demo-data",
-    "update-runtime": "node scripts/maintain.mjs update-runtime"
+    "update-runtime": "node scripts/maintain.mjs update-runtime",
+    "update-module": "node scripts/maintain.mjs update-module"
   }
 }

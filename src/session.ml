@@ -1,5 +1,5 @@
-(* Query/introspection over any Runtime_store.S, shaped like the native
-   server's POST /query (dsl, execute) and GET /predicates?detailed=true. *)
+(* Query/introspection over any Runtime_store.S, returning the same JSON as
+   native BeingDB's Controller. *)
 
 open Beingdb_runtime
 
@@ -14,7 +14,7 @@ let rec run p =
       Lwt.wakeup_paused ();
       run p
 
-(* Same default as the native server's [max_results]. *)
+(* Same default as the native REPL's row limit. *)
 let max_results = 1000
 
 let strings l = `List (List.map (fun s -> `String s) l)
@@ -49,7 +49,7 @@ module Make (Store : Runtime_store.S) = struct
     { store; env; index = lazy (run (Lookup.build_index store env)) }
   let environment t = t.env
 
-  (* Mirrors the native server's DSL execute: the full projected result
+  (* Mirrors Controller.execute_dsl: the full projected result
      gives [total]; offset/limit and the max_results cap select the page,
      with [hasMore], and [truncated] when the cap, not the query's own
      limit, cut it. An empty first page carries the "diagnose" action's
@@ -74,7 +74,7 @@ module Make (Store : Runtime_store.S) = struct
                   ( "message",
                     `String
                       (Printf.sprintf
-                         "Only the first %d rows are returned (the server's max_results limit); more rows match. Page through \
+                         "Only the first %d rows are returned (the row limit); more rows match. Page through \
                           them with 'offset', or add constraints to narrow the query."
                          max_results) );
                 ];
@@ -116,7 +116,7 @@ module Make (Store : Runtime_store.S) = struct
         | Core_query.Aggregate_overflow message -> failure "aggregate_overflow" message
         | exn -> failure "internal_error" (Printf.sprintf "Query error: %s" (Printexc.to_string exn)))
 
-  (* The native server's DSL "validate" and "explain" actions (Controller's
+  (* Native BeingDB's "validate" and "explain" actions (Controller's
      validation_envelope): parse and lower against the environment, then
      report the projection or BeingDB's own plan, without executing. *)
   let envelope t ~valid errors warnings extra =
@@ -159,11 +159,11 @@ module Make (Store : Runtime_store.S) = struct
           ("planText", `String (Query_engine.explain cq.Core_query.query));
         ])
 
-  (* BeingDB's own serialisation (as served by GET /predicates?detailed=true),
+  (* BeingDB's own serialisation of the schema,
      so declared roles, semantic types and descriptions are exposed too. *)
   let predicates t : Yojson.Safe.t = Query_environment.to_json t.env
 
-  (* The native server's DSL "diagnose" action: validation, data-aware
+  (* Native BeingDB's "diagnose" action: validation, data-aware
      diagnostics and proven repairs, computed by BeingDB, not executed. *)
   let diagnose t text : Yojson.Safe.t =
     match Query_validation.check_query_length text with
@@ -172,8 +172,7 @@ module Make (Store : Runtime_store.S) = struct
         try `Assoc (run (Report.fields t.store t.env text) @ environment_fields t.env)
         with exn -> failure "internal_error" (Printf.sprintf "Diagnose error: %s" (Printexc.to_string exn)))
 
-  (* The native server's GET /resolve and GET /about (Controller.resolve and
-     Controller.about, with Api's parameter checks): the same bodies, the
+  (* Controller.resolve and Controller.about: the same bodies, the
      same error codes and messages. *)
   let lookup_fields (env : Query_environment.t) =
     [ ("languageVersion", `String env.language_version); ("environmentFingerprint", `String env.fingerprint) ]

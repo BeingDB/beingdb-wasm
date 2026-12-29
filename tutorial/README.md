@@ -18,7 +18,7 @@ module and the REWIND data, with no backend, analytics or third-party scripts.
 
 ## Run it
 
-From the repository root, with Node >= 22 and nothing else installed:
+From the repository root, with Node >= 22.7 and nothing else installed:
 
 ```sh
 npm run dev                # serve the tutorial with the prebuilt runtime and bundled data
@@ -61,6 +61,7 @@ relative and works under any base path:
 ```
 index.html                       redirects to tutorial/
 tutorial/                        page, scripts, styles, lessons/*.json
+web/beingdb.js, web/version.js   JavaScript module
 web/main.bc.wasm.js              WASM loader (loads its .wasm relative to itself)
 web/main.bc.wasm.assets/*.wasm   BeingDB runtime
 web/rewind.browser.json          REWIND data
@@ -78,17 +79,17 @@ the live site.
 ## How it works
 
 ```
-index.html -> format.js, ui.js, app.js -> ../web/main.bc.wasm.js (BeingDB runtime)
-           -> ../web/rewind.browser.json   BeingDB.load(...)
+index.html -> format.js, ui.js, app.js -> ../web/beingdb.js       JavaScript module
+                                          -> ../web/main.bc.wasm.js  BeingDB runtime
+           -> ../web/rewind.browser.json   beingdb.load(...)
            -> lessons/index.json, lessons/*.json
 ```
 
 - **The runtime** is the existing `beingdb-wasm` build (`web/main.ml`). The
-  page calls only its JavaScript API: `load`, `query`, `predicates`,
+  page calls only its JavaScript module: `load`, `query`, `predicates`,
   `validate`, `diagnose` and `explain`. Parsing, validation, execution,
   diagnostics, proven repairs and query plans all come from BeingDB's own
-  code; responses have the same shape as the native server's `POST /query`
-  and `GET /predicates?detailed=true`.
+  code.
 - **`ui.js`** renders editors, result tables, schema browsing and BeingDB's
   messages; it is shared with the [explorer](../explorer/). It does not
   interpret queries. "Apply repair" loads BeingDB's `repair.query` into the
@@ -191,7 +192,7 @@ A lesson file looks like this:
 npm test        # or: dune test
 ```
 
-`web/tutorial.cjs` loads the same WASM build and data in Node (once with the
+`web/tutorial.mjs` loads the same WASM build and data in Node (once with the
 fresh build and once with the prebuilt runtime in `prebuilt/`) and checks that:
 
 - the runtime initialises and exposes the tutorial's API;
@@ -205,16 +206,15 @@ fresh build and once with the prebuilt runtime in `prebuilt/`) and checks that:
   without throwing, and the runtime keeps working afterwards;
 - the presentation helpers escape HTML and reject non-HTTP links.
 
-It lives in `web/` next to the other Node tests because the WASM loader
-resolves its assets relative to the main script (`web/runtime.cjs` points
-that at whichever runtime is under test).
+It lives in `web/` next to the other Node tests; `web/runtime.mjs` selects
+which runtime is under test.
 
 ## Relationship to the native tutorial
 
 The browser tutorial is shorter and is aimed at workshops (30 to 60 minutes).
 It keeps the native tutorial's concepts, order, examples and data caveat, and
 leaves out what only exists because of the command-line workflow: installing,
-`beingdb clone`/`compile`/`pull`, the REPL, query files and the HTTP server.
+`beingdb clone`/`compile`/`pull`, the REPL and query files.
 For those, and for the complete query language, see the native
 [tutorial](https://github.com/beingdb/beingdb/blob/main/docs/tutorial.md)
 and [query language reference](https://github.com/beingdb/beingdb/blob/main/docs/query-language.md).

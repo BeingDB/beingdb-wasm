@@ -21,7 +21,7 @@ let test_three_way_join () =
   let r = Beingdb_wasm.query "find Artist, Work\nwhere\n  person(Artist)\n  created_by(Work, Artist)\n  year_created(Work, Y)\n  Y < 1970\n" in
   Alcotest.(check (list string)) "rows" [ "artist_1,work_3" ] (rows r)
 
-(* Same semantics as the native server's DSL execute. *)
+(* Same semantics as native BeingDB's execute. *)
 let test_has_more_and_truncated () =
   let s = Beingdb_wasm.Fixture_session.open_store (Beingdb_runtime.Memory_store.of_facts Beingdb_wasm.fixture) in
   let works = "find Work\nwhere\n  created_by(Work, A)\n" in
@@ -42,7 +42,7 @@ let test_has_more_and_truncated () =
   check "own limit above cap" ~max_results:1 (works ^ "limit 5\n") ~count:1 ~has_more:true ~truncated:true;
   check "last page" (works ^ "limit 2\noffset 2\n") ~count:1 ~has_more:false ~truncated:false
 
-(* Like the native server: past the row cap is an error with its own code. *)
+(* Like native BeingDB: past the row cap is an error with its own code. *)
 let test_result_too_large () =
   let saved = !Beingdb_runtime.Query_validation.Config.max_intermediate_results in
   Beingdb_runtime.Query_validation.Config.max_intermediate_results := 1;
@@ -119,7 +119,8 @@ let test_declared_metadata () =
   let r = Beingdb_wasm.Fixture_session.query s "find Work, Artist\nwhere\n  created_by(Work, Artist)\n  person(Artist)\n" in
   Alcotest.(check (list string)) "query rows" [ "work_1,artist_1" ] (rows r)
 
-(* validate/explain check without executing, in the native server's envelope. *)
+(* validate/explain check without executing, in
+   native BeingDB's envelope. *)
 let test_validate_and_explain () =
   let q = "find distinct Artist\nwhere\n  created_by(W, Artist)\n  year_created(W, Y)\n  Y >= @1970\n" in
   let v = Beingdb_wasm.validate q in

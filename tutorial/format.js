@@ -21,17 +21,7 @@
       .join("");
   }
 
-  // Parse a runtime response defensively: the UI must never throw on output.
-  function parse(text) {
-    try {
-      const json = JSON.parse(text);
-      return json && typeof json === "object" ? json : { error: { code: "bad_response", message: String(text) } };
-    } catch (e) {
-      return { error: { code: "bad_response", message: `Unreadable response: ${String(text).slice(0, 200)}` } };
-    }
-  }
-
-  // Which response family is this? Mirrors the native server's response shapes.
+  // Which response family is this? See BeingDB's docs/api.md for the shapes.
   function classify(r, action = "execute") {
     if (!r || typeof r !== "object") return { kind: "failure", code: "bad_response", message: "No response" };
     if (r.error) return { kind: "failure", code: r.error.code, message: r.error.message };
@@ -79,5 +69,5 @@
     }
   }
 
-  return { escapeHtml, inline, parse, classify, cellText, literal };
+  return { escapeHtml, inline, classify, cellText, literal };
 });

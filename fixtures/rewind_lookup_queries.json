@@ -1,5 +1,5 @@
 {
-  "description": "GET /resolve and GET /about requests recorded as goldens by make_golden.mjs; web/rewind.cjs checks BeingDB.resolve/about against them.",
+  "description": "resolve and about requests recorded as goldens by make_golden.mjs; web/rewind.cjs checks BeingDB.resolve/about against them.",
   "resolve": [
     { "name": "exact_names", "text": "Which works did Judith Goddard and David Hall make at Oval House?" },
     { "name": "fuzzy_name", "text": "what did david critchly make" },

@@ -20,8 +20,9 @@
  (alias page)
  (deps
   index.html
-  demo.js
   parity.html
+  beingdb.js
+  version.js
   main.bc.wasm.js
   rewind.browser.json
   rewind.browser.meta.json
@@ -29,73 +30,52 @@
   ../fixtures/rewind_golden.json)
  (action (progn)))
 
-; WASM smoke test: load the artefact in Node and call BeingDB.query. It lives
-; here because the loader resolves its assets relative to the main script.
 (rule
- (alias runtest)
- (enabled_if %{bin-available:node})
- (deps smoke.cjs main.bc.wasm.js)
- (action (run node smoke.cjs)))
+ (copy ../js/beingdb.js beingdb.js))
 
-; Real Rewind export in WASM vs goldens recorded from the native server, and
-; the bundled dataset vs its metadata. Run against this build and against the
-; committed prebuilt runtime (prebuilt/, used by `npm run dev`).
+(rule
+ (copy ../js/version.js version.js))
+
+; The Node tests, through the JavaScript module: its own behaviour, REWIND
+; against goldens recorded from native BeingDB, and every tutorial lesson. Run
+; against this build and against the committed prebuilt runtime.
 (rule
  (alias runtest)
  (enabled_if %{bin-available:node})
  (deps
-  rewind.cjs
-  runtime.cjs
+  api.mjs
+  rewind.mjs
+  tutorial.mjs
+  runtime.mjs
   main.bc.wasm.js
-  rewind.browser.json
-  ../data/rewind.browser.meta.json
-  ../fixtures/rewind_queries.json
-  ../fixtures/rewind_diagnose_queries.json
-  ../fixtures/rewind_plan_queries.json
-  ../fixtures/rewind_lookup_queries.json
-  ../fixtures/rewind_golden.json)
- (action (run node rewind.cjs)))
-
-(rule
- (alias runtest)
- (enabled_if %{bin-available:node})
- (deps
-  rewind.cjs
-  runtime.cjs
-  (glob_files ../prebuilt/main.bc.wasm.assets/*.wasm)
-  rewind.browser.json
-  ../data/rewind.browser.meta.json
-  ../fixtures/rewind_queries.json
-  ../fixtures/rewind_diagnose_queries.json
-  ../fixtures/rewind_plan_queries.json
-  ../fixtures/rewind_lookup_queries.json
-  ../fixtures/rewind_golden.json)
- (action (run node rewind.cjs %{dep:../prebuilt/main.bc.wasm.js})))
-
-; Browser tutorial: every lesson step against the WASM runtime and Rewind export,
-; plus malformed-input robustness (see tutorial/README.md).
-(rule
- (alias runtest)
- (enabled_if %{bin-available:node})
- (deps
-  tutorial.cjs
-  runtime.cjs
-  main.bc.wasm.js
-  rewind.browser.json
-  ../fixtures/rewind_golden.json
+  (glob_files ../js/*)
+  (glob_files ../data/*.json)
+  (glob_files ../fixtures/*.json)
   ../tutorial/format.js
   (glob_files ../tutorial/lessons/*.json))
- (action (run node tutorial.cjs)))
+ (action
+  (progn
+   (run node api.mjs)
+   (run node rewind.mjs)
+   (run node tutorial.mjs))))
 
 (rule
  (alias runtest)
  (enabled_if %{bin-available:node})
  (deps
-  tutorial.cjs
-  runtime.cjs
+  api.mjs
+  rewind.mjs
+  tutorial.mjs
+  runtime.mjs
+  ../prebuilt/main.bc.wasm.js
   (glob_files ../prebuilt/main.bc.wasm.assets/*.wasm)
-  rewind.browser.json
-  ../fixtures/rewind_golden.json
+  (glob_files ../js/*)
+  (glob_files ../data/*.json)
+  (glob_files ../fixtures/*.json)
   ../tutorial/format.js
   (glob_files ../tutorial/lessons/*.json))
- (action (run node tutorial.cjs %{dep:../prebuilt/main.bc.wasm.js})))
+ (action
+  (progn
+   (run node api.mjs ../prebuilt)
+   (run node rewind.mjs ../prebuilt)
+   (run node tutorial.mjs ../prebuilt))))

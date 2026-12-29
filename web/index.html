@@ -11,19 +11,33 @@
 </head>
 <body>
   <h1>BeingDB WASM: minimal API demo</h1>
-  <p>The real BeingDB DSL parser, planner and evaluator, compiled with wasm_of_ocaml,
-     querying an export of the compiled Rewind interview pack.</p>
-  <p>Status: <span id="status">Loading WASM…</span></p>
+  <p>The real BeingDB parser, planner and evaluator, compiled with wasm_of_ocaml,
+     querying an export of the REWIND interviews.</p>
+  <p>Status: <span id="status">Loading…</span></p>
   <textarea id="query">find Artist, Work, Y
 where
   created_by(Work, Artist)
   year_created(Work, Y)
   Y between 1975 and 1980
 order by Y ascending</textarea>
-  <p><button id="run" disabled>Run query</button> <button id="predicates" disabled>List predicates</button>
-     <span id="timing"></span></p>
+  <p><button id="run" disabled>Run query</button> <span id="timing"></span></p>
   <pre id="result"></pre>
-  <script src="demo.js"></script>
-  <script src="main.bc.wasm.js"></script>
+  <script type="module">
+    import { createBeingDB } from "./beingdb.js";
+
+    const $ = (id) => document.getElementById(id);
+    const beingdb = await createBeingDB();
+    const summary = await beingdb.load(await (await fetch("rewind.browser.json")).text());
+    $("status").textContent = `${summary.predicates} predicates, ${summary.facts} facts (BeingDB ${beingdb.version.beingdb})`;
+
+    const run = async () => {
+      const { status, response, ms } = await beingdb.query($("query").value);
+      $("result").textContent = JSON.stringify(response, null, 2);
+      $("timing").textContent = `${status}, ${ms.toFixed(1)} ms`;
+    };
+    $("run").disabled = false;
+    $("run").addEventListener("click", run);
+    run();
+  </script>
 </body>
 </html>

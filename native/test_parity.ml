@@ -1,6 +1,6 @@
 (* Parity: native BeingDB over Irmin Pack vs the exported logical view read
    through Export_reader, both via the same Pack_layout and query engine, and
-   both against goldens recorded from the native BeingDB server. *)
+   both against goldens recorded from native BeingDB. *)
 
 open Beingdb_runtime
 module Pack_backend = Beingdb_pack_unix.Pack_backend

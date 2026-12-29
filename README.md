@@ -10,13 +10,13 @@ queries in their browser.
 
 - **The real engine.** BeingDB's parser, validator, planner, evaluator,
   diagnostics and proven repairs run unchanged in the browser, and responses
-  are tested to match the native `beingdb serve` exactly.
+  are tested to match native BeingDB exactly.
 - **Static hosting.** No database server to run, secure or pay for. A site is
   a few small files plus your data.
 - **Nothing to install for your users**, and nothing beyond Node for you: no
   OCaml, no Docker.
 - **Private.** Queries run locally and never leave the page.
-- **Small.** The runtime is 370 KB (120 KB gzipped). The REWIND example, with
+- **Small.** The runtime is 410 KB (140 KB gzipped). The REWIND example, with
   1,778 facts, is a 615 KB data file (200 KB gzipped).
 
 ## Try it
@@ -30,7 +30,7 @@ queries in their browser.
 
 ## Publish your own facts
 
-You need a BeingDB export of your facts and Node >= 22.
+You need a BeingDB export of your facts and Node >= 22.7.
 
 **1. Export your facts with BeingDB.** BeingDB compiles a Git repository of
 facts into a pack store, and `beingdb export` writes that pack as a single
@@ -62,7 +62,7 @@ Cloudflare Pages, S3, or a plain web server. It is self-contained:
 my-site/
   index.html, explorer.js, ui.js, format.js, style.css   the page
   beingdb.json                                           title, description, examples, data URL
-  runtime/                                               BeingDB WASM runtime
+  runtime/                                               BeingDB WASM runtime and its JavaScript module
   data/facts.browser.json                                your facts
 ```
 
@@ -128,32 +128,75 @@ writing the site.
 
 ## The JavaScript API
 
-The page is a thin layer over a small API, which you can also use directly in
-your own pages. Load the runtime (`runtime/main.bc.wasm.js`, which finds its
-`.wasm` next to itself) and it calls `window.onBeingDBReady`:
+The page is a thin layer over a JavaScript module, which you can use in your
+own pages, or in Node >= 22.7:
 
 ```js
-window.onBeingDBReady = async (BeingDB) => {
-  const text = await (await fetch("data/facts.browser.json")).text();
-  BeingDB.load(text);        // -> '{"predicates":114,"facts":1778,...}'
-  BeingDB.query(dsl);        // -> JSON string (same shape as POST /query, dsl)
-  BeingDB.predicates();      // -> JSON string (same shape as GET /predicates?detailed=true)
-  BeingDB.diagnose(dsl);     // -> JSON string (same body as POST /query, dsl, action "diagnose")
-  BeingDB.validate(dsl);     // -> JSON string (same body as POST /query, dsl, action "validate")
-  BeingDB.explain(dsl);      // -> JSON string (same body as POST /query, dsl, action "explain")
-  BeingDB.resolve(text, candidates);  // -> JSON string (same body as GET /resolve)
-  BeingDB.about(value, limit);        // -> JSON string (same body as GET /about)
-};
+import { createBeingDB } from "./runtime/beingdb.js";
+
+const beingdb = await createBeingDB();
+await beingdb.load(await (await fetch("data/facts.browser.json")).text());
+
+const { status, response } = await beingdb.query(`
+find Work, Medium
+where
+  created_by(Work, kevin_atherton)
+  uses_medium(Work, Medium)`);
+
+if (status === "ok") console.table(response.results);
+else console.log(response.errors ?? response.error);
 ```
 
-Load once, query many times. `load` returns `{"error": ...}` for a file it
-cannot read. Before `load`, queries run against a tiny built-in sample.
+`createBeingDB()` finds the runtime files next to `beingdb.js`; pass
+`{ runtime: "https://example.org/runtime/" }` if they are elsewhere. Every
+method returns a promise. Load once, query many times.
 
-Every response has the shape of the native server's; see BeingDB's
+| Method | |
+|---|---|
+| `load(text)` | Load an export, replacing any earlier one. Returns its predicate and fact counts and its `environmentFingerprint` |
+| `predicates()` | The schema of the loaded facts |
+| `query(dsl)` | Run a query |
+| `diagnose(dsl)`, `validate(dsl)`, `explain(dsl)` | Check a query without running it |
+| `resolve(text, candidates)` | Find the stored values a text mentions |
+| `about(value, limit)` | Every fact a value occurs in |
+
+`load` and `predicates` return their answer directly. The others return
+`{ status, response, ms }`, where `status` is:
+
+- `"ok"`: `response` is the answer;
+- `"invalid"`: the query has a problem, described in `response.errors`;
+- `"error"`: the query could not be run, or an argument was out of range;
+  see `response.error`.
+
+So a mistake in a query is never thrown. What is thrown is a `BeingDBError`,
+whose `code` is `runtime_failed` (the runtime could not start),
+`invalid_export` (the file cannot be loaded), `not_loaded` (nothing is loaded
+yet) or `runtime_exception`. TypeScript types are in
+[js/beingdb.d.ts](js/beingdb.d.ts).
+
+The responses are BeingDB's own, described in its
 [API reference](https://github.com/beingdb/beingdb/blob/main/docs/api.md).
+`version`, also exported by the module, says which BeingDB release, query
+language and export format the runtime was built for.
 
-- `query(dsl)` caps results at 1000 rows, like the server's default
-  `max_results`: `count` is the number of rows returned, `total` the number
+### Use it from another project
+
+Each [release](https://github.com/beingdb/beingdb-wasm/releases) has an
+archive with the runtime, the module and its types, which npm can install by
+URL. `package-lock.json` then pins its checksum.
+
+```sh
+npm install https://github.com/beingdb/beingdb-wasm/releases/download/v0.6.0/beingdb-wasm-0.6.0.tgz
+```
+
+In Node, `import { createBeingDB } from "beingdb-wasm"`. For a web page, copy
+`node_modules/beingdb-wasm/prebuilt/` into your site and import its
+`beingdb.js`.
+
+### Responses
+
+- `query(dsl)` returns at most 1000 rows: `count` is the number of rows
+  returned, `total` the number
   the query matches, `hasMore` is `true` when more rows match than were
   returned, and `truncated` (with a `results_truncated` warning) is `true`
   only when the cap stopped it. An empty first page also carries the
@@ -172,13 +215,13 @@ Every response has the shape of the native server's; see BeingDB's
   example the names in a question), matching exactly, by
   [`label`/`alias`](https://github.com/beingdb/beingdb/blob/main/docs/query-language.md#naming-values-label-and-alias),
   with small misspellings, or as part of a longer name; see
-  [`GET /resolve`](https://github.com/beingdb/beingdb/blob/main/docs/api.md#resolve-values-mentioned-in-text).
+  [Resolve values](https://github.com/beingdb/beingdb/blob/main/docs/api.md#resolve-values-mentioned-in-text).
   `candidates` (1-50, default 10) is optional. The name index is built on
   the first call after `load`.
 - `about(value, limit)` lists every fact a value (one literal, e.g.
   `judith_goddard` or `"Hey Bud"`) occurs in, grouped by predicate and
   position, at most `limit` (1-100, default 20) per group; see
-  [`GET /about`](https://github.com/beingdb/beingdb/blob/main/docs/api.md#everything-about-a-value).
+  [Everything about a value](https://github.com/beingdb/beingdb/blob/main/docs/api.md#everything-about-a-value).
 
 ## How it works
 
@@ -208,7 +251,7 @@ Current Chrome and other Chromium browsers, Firefox and Safari. The release buil
   medium datasets; very large packs would need chunked loading.
 - There is no query timeout in the browser; the engine's limit on
   intermediate results still applies.
-- The site is read-only, like `beingdb serve`: to change the facts, edit them
+- The site is read-only: to change the facts, edit them
   in Git, compile, export and publish again.
 
 ## Developing BeingDB WASM
@@ -231,7 +274,7 @@ when it starts, so re-run it after editing them. See
 ### Build from source
 
 Building the runtime needs opam, Binaryen (`brew install binaryen`), Node >=
-22, and BeingDB checked out next to this repository. Only BeingDB's portable
+22.7, and BeingDB checked out next to this repository. Only BeingDB's portable
 runtime sources are used (`vendor/beingdb_runtime` is a committed symlink to
 `../beingdb/lib/runtime`); nothing native is compiled.
 
@@ -251,6 +294,8 @@ opam install dune lwt yojson digestif js_of_ocaml wasm_of_ocaml-compiler conf-bi
 | `npm run verify:tutorial` | Check `dist/site/` (tutorial and explorer) in headless Chrome under `/beingdb-wasm/` |
 | `npm run deploy` | Run the GitHub Pages workflow on `main` (needs `gh`) |
 | `npm run update-runtime` | Rebuild the release runtime into `prebuilt/` |
+| `npm run update-module` | Copy the JavaScript module (`js/`) and version into `prebuilt/`, without rebuilding |
+| `npm run test:prebuilt` | The Node tests against `prebuilt/` only (no OCaml) |
 | `npm run update-demo-data` | Regenerate the bundled REWIND dataset (see below) |
 
 `dune build` alone builds the runtime and the pages in `_build/default/web`
@@ -281,16 +326,31 @@ then commit `prebuilt/` (and update `BEINGDB_REF` in `pages.yml` when moving
 to a new BeingDB commit). Published sites keep the runtime they were bundled
 with until they are re-bundled.
 
+### Release
+
+Set `version` in `package.json`, run `npm run update-module` and `npm test`,
+and commit. Then, on `main`:
+
+```sh
+git tag v0.6.0
+git push origin v0.6.0
+```
+
+[`.github/workflows/release.yml`](.github/workflows/release.yml) tests
+`prebuilt/`, packs it, installs the archive in an empty project to check it,
+and publishes it with its checksum.
+
 ### Layout
 
 ```
 src/                 portable OCaml: Session (query/introspection), Export_reader
+js/                  the JavaScript module and its types
 web/                 WASM entry point, API demo page, parity page, Node tests
 explorer/            the deployable query page (bundled by `npm run bundle`)
 tutorial/            interactive tutorial; ui.js and format.js are shared with the explorer
 prebuilt/            prebuilt release runtime (generated)
 data/                bundled REWIND dataset and its metadata (generated)
-fixtures/            shared REWIND queries + goldens from the native server
+fixtures/            shared REWIND queries + goldens from native BeingDB
 scripts/site.mjs     static sites: bundle, dev, build, serve, verify, deploy
 scripts/maintain.mjs maintainer: update-demo-data, update-runtime, check
 native/              Irmin Pack vs export parity test (needs Irmin Pack; separate dune root)
@@ -302,7 +362,7 @@ vendor/              symlink to ../beingdb/lib/runtime
 The tutorial and the tests use a bundled export of the
 [REWIND interviews](https://github.com/beingdb/beingdb-rewind-interviews)
 ([data/rewind.browser.json](data/rewind.browser.json)), with goldens recorded
-from the native server ([fixtures/rewind_golden.json](fixtures/rewind_golden.json))
+from native BeingDB ([fixtures/rewind_golden.json](fixtures/rewind_golden.json))
 and metadata ([data/rewind.browser.meta.json](data/rewind.browser.meta.json):
 checksum, `environmentFingerprint`, counts, provenance). Regenerate all three
 when the REWIND facts or BeingDB's pack format change:
@@ -314,10 +374,10 @@ npm run update-demo-data
 This works in a temporary directory and does not modify the facts or any
 existing pack store:
 
-1. builds native BeingDB in `../beingdb`;
+1. builds native BeingDB, and its `test/native_responses.exe`, in `../beingdb`;
 2. clones the REWIND facts and compiles them into a fresh pack;
 3. exports it with `beingdb export`;
-4. starts native `beingdb serve` on the pack and records the goldens
+4. runs `native_responses.exe` on the pack to record the goldens
    (`fixtures/make_golden.mjs`), which include its `environmentFingerprint`;
 5. installs the dataset, its metadata and the goldens together;
 6. validates: `dune build`; `dune test` (the built and prebuilt runtimes load
@@ -352,8 +412,7 @@ pack at `PACK` and native BeingDB's opam switch `SWITCH`:
 
 ```sh
 beingdb export --pack PACK -o data/rewind.browser.json
-beingdb serve --pack PACK --port 8091 &
-node fixtures/make_golden.mjs http://localhost:8091
+node fixtures/make_golden.mjs ../beingdb/_build/default/test/native_responses.exe PACK
 BEINGDB_PACK=PACK opam exec --switch=SWITCH -- dune test --root native   # Irmin Pack vs export parity
 ```
 
